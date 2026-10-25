@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-10-18T11:58:26.854Z",
+ "startedAt": "2026-10-25T12:21:38.806Z",
  "quarter": "CY2026Q2",
  "universe": {
   "framesCandidates": 231,
   "rosterRows": 212,
   "rosterUnanswered": false,
-  "withTicker": 129,
+  "withTicker": 130,
   "rows": 54,
   "submissionsUnanswered": [],
   "noListingDate": []
@@ -26,9 +26,9 @@
  "flagCount": 565,
  "framesFetched": 21,
  "rateLimitHits": 0,
- "bytesWritten": 15468825,
+ "bytesWritten": 15468826,
  "holdings": {
-  "startedAt": "2026-10-18T11:59:17.151Z",
+  "startedAt": "2026-10-25T12:22:31.092Z",
   "attempted": 6,
   "written": 1,
   "unchanged": [
@@ -1271,7 +1271,7 @@
      "tag": 56500906,
      "diffPct": 0.035398
     },
-    "source": "instance",
+    "source": "dataset",
     "tried": [
      {
       "variant": "tagged rows",
@@ -1405,20 +1405,20 @@
   ],
   "failed": [],
   "sources": {
-   "dataset": 0,
-   "instance": 6,
+   "dataset": 1,
+   "instance": 5,
    "table": 1
   },
   "zips": [
    {
     "month": "2026_08",
-    "status": "cached",
-    "bytes": 75870583,
+    "status": "downloaded",
+    "bytes": 75864269,
     "filings": 174
    },
    {
     "month": "2026_09",
-    "status": "cached",
+    "status": "downloaded",
     "bytes": 417557,
     "filings": 2
    },
@@ -1443,14 +1443,14 @@
   },
   "prose": 6,
   "downloads": {
-   "bytes": 25338998,
-   "files": 12,
-   "checks": 2,
-   "requests": 18
+   "bytes": 101193026,
+   "files": 13,
+   "checks": 0,
+   "requests": 17
   },
   "notes": [],
-  "finishedAt": "2026-10-18T11:59:26.641Z",
-  "durationSeconds": 9
+  "finishedAt": "2026-10-25T12:22:46.196Z",
+  "durationSeconds": 15
  },
  "composite": {
   "members": 34,
@@ -1497,6 +1497,6 @@
    "universe": 54
   }
  },
- "finishedAt": "2026-10-18T11:59:26.996Z",
- "durationSeconds": 60
+ "finishedAt": "2026-10-25T12:22:46.611Z",
+ "durationSeconds": 68
 }

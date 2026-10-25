@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-10-18T11:55:11.063Z",
+  "startedAt": "2026-10-25T12:17:53.317Z",
   "definitionsVersion": 2,
   "companiesAttempted": 137,
   "companiesWritten": 137,
@@ -24,6 +24,12 @@
       "message": "assets do not equal liabilities plus total equity — off by 3.26% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
     },
     {
+      "ticker": "HON",
+      "severity": "warn",
+      "code": "negative_revenue",
+      "message": "revenue is negative, which usually means a contra-revenue tag"
+    },
+    {
       "ticker": "SPG",
       "severity": "warn",
       "code": "balance_sheet_tie",
@@ -37,7 +43,7 @@
     }
   ],
   "errorCount": 0,
-  "warnCount": 5,
-  "finishedAt": "2026-10-18T11:55:34.602Z",
-  "durationSeconds": 24
+  "warnCount": 6,
+  "finishedAt": "2026-10-25T12:18:30.609Z",
+  "durationSeconds": 37
 }
