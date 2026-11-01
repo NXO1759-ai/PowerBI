@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-10-25T12:17:53.317Z",
+  "startedAt": "2026-11-01T13:59:04.440Z",
   "definitionsVersion": 2,
   "companiesAttempted": 137,
   "companiesWritten": 137,
@@ -39,11 +39,11 @@
       "ticker": "SPGI",
       "severity": "warn",
       "code": "balance_sheet_tie",
-      "message": "assets do not equal liabilities plus total equity — off by 8.09% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
+      "message": "assets do not equal liabilities plus total equity — off by 11.13% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
     }
   ],
   "errorCount": 0,
   "warnCount": 6,
-  "finishedAt": "2026-10-25T12:18:30.609Z",
-  "durationSeconds": 37
+  "finishedAt": "2026-11-01T13:59:39.542Z",
+  "durationSeconds": 35
 }

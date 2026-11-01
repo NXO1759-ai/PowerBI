@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-10-25T12:21:38.806Z",
+ "startedAt": "2026-11-01T14:02:33.782Z",
  "quarter": "CY2026Q2",
  "universe": {
   "framesCandidates": 231,
   "rosterRows": 212,
   "rosterUnanswered": false,
-  "withTicker": 130,
+  "withTicker": 129,
   "rows": 54,
   "submissionsUnanswered": [],
   "noListingDate": []
@@ -23,17 +23,16 @@
  ],
  "errorCount": 0,
  "warnCount": 1,
- "flagCount": 565,
+ "flagCount": 564,
  "framesFetched": 21,
  "rateLimitHits": 0,
- "bytesWritten": 15468826,
+ "bytesWritten": 15626224,
  "holdings": {
-  "startedAt": "2026-10-25T12:22:31.092Z",
-  "attempted": 6,
-  "written": 1,
+  "startedAt": "2026-11-01T14:03:24.448Z",
+  "attempted": 8,
+  "written": 4,
   "unchanged": [
    "AFCG",
-   "ARCC",
    "BBDC",
    "BCIC",
    "BCSF",
@@ -50,7 +49,6 @@
    "GECC",
    "GLAD",
    "GSBD",
-   "HTGC",
    "ICMB",
    "KBDC",
    "LIEN",
@@ -62,7 +60,6 @@
    "NMFC",
    "OBDC",
    "OCSL",
-   "OFS",
    "OTF",
    "OXSQ",
    "PFLT",
@@ -71,6 +68,7 @@
    "PNNT",
    "PSBD",
    "PSEC",
+   "RAND",
    "RVII",
    "RWAY",
    "SCM",
@@ -896,6 +894,114 @@
     "unchanged": true
    },
    {
+    "ticker": "RAND",
+    "accn": "0001193125-26-333983",
+    "reason": "cost and fair value both outside tolerance",
+    "cost": {
+     "sum": 61931025,
+     "tag": 67460476,
+     "diffPct": 0.081966
+    },
+    "fv": {
+     "sum": 54500906,
+     "tag": 56500906,
+     "diffPct": 0.035398
+    },
+    "tried": [
+     {
+      "variant": "tagged rows",
+      "n": 33,
+      "cost": {
+       "sum": 61931025,
+       "tag": 67460476,
+       "diffPct": 0.081966
+      },
+      "fv": {
+       "sum": 54500906,
+       "tag": 56500906,
+       "diffPct": 0.035398
+      },
+      "reason": "cost and fair value both outside tolerance"
+     },
+     {
+      "variant": "tagged rows with cost-only rows at fair value 0",
+      "n": 45,
+      "cost": {
+       "sum": 67460476,
+       "tag": 67460476,
+       "diffPct": 0
+      },
+      "fv": {
+       "sum": 54500906,
+       "tag": 56500906,
+       "diffPct": 0.035398
+      },
+      "reason": "fair value outside tolerance"
+     },
+     {
+      "variant": "tagged rows with cost-only rows at the printed fair value (1 of 12 filled from the table)",
+      "n": 45,
+      "cost": {
+       "sum": 67460476,
+       "tag": 67460476,
+       "diffPct": 0
+      },
+      "fv": {
+       "sum": 55200906,
+       "tag": 56500906,
+       "diffPct": 0.023008
+      },
+      "reason": "fair value outside tolerance"
+     },
+     {
+      "variant": "tagged rows + 42 table-only rows",
+      "n": 75,
+      "cost": {
+       "sum": 98116090,
+       "tag": 67460476,
+       "diffPct": 0.454423
+      },
+      "fv": {
+       "sum": 89060702,
+       "tag": 56500906,
+       "diffPct": 0.57627
+      },
+      "reason": "cost and fair value both outside tolerance"
+     },
+     {
+      "variant": "tagged rows with cost-only rows at fair value 0 + 42 table-only rows",
+      "n": 87,
+      "cost": {
+       "sum": 103645541,
+       "tag": 67460476,
+       "diffPct": 0.536389
+      },
+      "fv": {
+       "sum": 89760702,
+       "tag": 56500906,
+       "diffPct": 0.58866
+      },
+      "reason": "cost and fair value both outside tolerance"
+     },
+     {
+      "variant": "table rows",
+      "n": 61,
+      "cost": {
+       "sum": 78302654,
+       "tag": 67460476,
+       "diffPct": 0.160719
+      },
+      "fv": {
+       "sum": 76280049,
+       "tag": 56500906,
+       "diffPct": 0.350068
+      },
+      "reason": "cost and fair value both outside tolerance"
+     }
+    ],
+    "unchanged": true
+   },
+   {
     "ticker": "SCM",
     "accn": "0001104659-26-093435",
     "reason": "cost and fair value both outside tolerance",
@@ -1256,117 +1362,6 @@
     "tagSource": "instance (the company file lacks the period)"
    },
    {
-    "ticker": "RAND",
-    "accn": "0001193125-26-333983",
-    "period": "2026-06-30",
-    "reason": "cost and fair value both outside tolerance",
-    "rows": 33,
-    "cost": {
-     "sum": 61931025,
-     "tag": 67460476,
-     "diffPct": 0.081966
-    },
-    "fv": {
-     "sum": 54500906,
-     "tag": 56500906,
-     "diffPct": 0.035398
-    },
-    "source": "dataset",
-    "tried": [
-     {
-      "variant": "tagged rows",
-      "n": 33,
-      "cost": {
-       "sum": 61931025,
-       "tag": 67460476,
-       "diffPct": 0.081966
-      },
-      "fv": {
-       "sum": 54500906,
-       "tag": 56500906,
-       "diffPct": 0.035398
-      },
-      "reason": "cost and fair value both outside tolerance"
-     },
-     {
-      "variant": "tagged rows with cost-only rows at fair value 0",
-      "n": 45,
-      "cost": {
-       "sum": 67460476,
-       "tag": 67460476,
-       "diffPct": 0
-      },
-      "fv": {
-       "sum": 54500906,
-       "tag": 56500906,
-       "diffPct": 0.035398
-      },
-      "reason": "fair value outside tolerance"
-     },
-     {
-      "variant": "tagged rows with cost-only rows at the printed fair value (1 of 12 filled from the table)",
-      "n": 45,
-      "cost": {
-       "sum": 67460476,
-       "tag": 67460476,
-       "diffPct": 0
-      },
-      "fv": {
-       "sum": 55200906,
-       "tag": 56500906,
-       "diffPct": 0.023008
-      },
-      "reason": "fair value outside tolerance"
-     },
-     {
-      "variant": "tagged rows + 42 table-only rows",
-      "n": 75,
-      "cost": {
-       "sum": 98116090,
-       "tag": 67460476,
-       "diffPct": 0.454423
-      },
-      "fv": {
-       "sum": 89060702,
-       "tag": 56500906,
-       "diffPct": 0.57627
-      },
-      "reason": "cost and fair value both outside tolerance"
-     },
-     {
-      "variant": "tagged rows with cost-only rows at fair value 0 + 42 table-only rows",
-      "n": 87,
-      "cost": {
-       "sum": 103645541,
-       "tag": 67460476,
-       "diffPct": 0.536389
-      },
-      "fv": {
-       "sum": 89760702,
-       "tag": 56500906,
-       "diffPct": 0.58866
-      },
-      "reason": "cost and fair value both outside tolerance"
-     },
-     {
-      "variant": "table rows",
-      "n": 61,
-      "cost": {
-       "sum": 78302654,
-       "tag": 67460476,
-       "diffPct": 0.160719
-      },
-      "fv": {
-       "sum": 76280049,
-       "tag": 56500906,
-       "diffPct": 0.350068
-      },
-      "reason": "cost and fair value both outside tolerance"
-     }
-    ],
-    "tagSource": "company file"
-   },
-   {
     "ticker": "SVVC",
     "accn": "0001437749-26-028070",
     "period": "2026-06-30",
@@ -1405,9 +1400,9 @@
   ],
   "failed": [],
   "sources": {
-   "dataset": 1,
-   "instance": 5,
-   "table": 1
+   "dataset": 0,
+   "instance": 8,
+   "table": 2
   },
   "zips": [
    {
@@ -1432,7 +1427,7 @@
    }
   ],
   "table": {
-   "used": 1,
+   "used": 4,
    "unusable": 0,
    "none": 0
   },
@@ -1441,42 +1436,42 @@
    "used": 0,
    "failed": 0
   },
-  "prose": 6,
+  "prose": 8,
   "downloads": {
-   "bytes": 101193026,
-   "files": 13,
+   "bytes": 141845605,
+   "files": 18,
    "checks": 0,
-   "requests": 17
+   "requests": 22
   },
   "notes": [],
-  "finishedAt": "2026-10-25T12:22:46.196Z",
-  "durationSeconds": 15
+  "finishedAt": "2026-11-01T14:03:44.307Z",
+  "durationSeconds": 20
  },
  "composite": {
   "members": 34,
-  "changed": false,
+  "changed": true,
   "totals": {
-   "fv": 137361984121,
-   "cost": 139368648247,
-   "thirdPartyDebtCost": 108474833180,
-   "holdings": 14156,
-   "thirdPartyDebtHoldings": 9589
+   "fv": 137441708121,
+   "cost": 139392285247,
+   "thirdPartyDebtCost": 108236758180,
+   "holdings": 14136,
+   "thirdPartyDebtHoldings": 9556
   },
   "weighted": {
-   "yieldAtCost": 0.095,
-   "yieldAtFv": 0.0969,
-   "spreadCostWeighted": 0.0534,
-   "floatingShare": 0.9492,
-   "nonAccrualCost": 0.0273,
-   "nonAccrualFv": 0.0126,
-   "pikShareOfTotal": 0.1232,
+   "yieldAtCost": 0.0958,
+   "yieldAtFv": 0.0977,
+   "spreadCostWeighted": 0.0535,
+   "floatingShare": 0.9477,
+   "nonAccrualCost": 0.027,
+   "nonAccrualFv": 0.0127,
+   "pikShareOfTotal": 0.1251,
    "pikShareOfInterest": null,
-   "pikShareOfInterestContractual": 0.0769,
-   "fvOverCost": 0.9856,
-   "debtToEquity": 1.1262,
-   "assetCoverage": 1.9236,
-   "opexRatio": 0.0485,
-   "tiiYieldOnAvgCost": 0.0999
+   "pikShareOfInterestContractual": 0.0774,
+   "fvOverCost": 0.986,
+   "debtToEquity": 1.1204,
+   "assetCoverage": 1.9245,
+   "opexRatio": 0.0491,
+   "tiiYieldOnAvgCost": 0.1052
   },
   "n": {
    "filers": 34,
@@ -1484,8 +1479,8 @@
    "yieldAtFv": 19,
    "spreadCostWeighted": 31,
    "floatingShare": 31,
-   "nonAccrualCost": 30,
-   "nonAccrualFv": 30,
+   "nonAccrualCost": 29,
+   "nonAccrualFv": 29,
    "pikShareOfTotal": 18,
    "pikShareOfInterest": 0,
    "pikShareOfInterestContractual": 28,
@@ -1493,10 +1488,10 @@
    "debtToEquity": 29,
    "assetCoverage": 31,
    "opexRatio": 30,
-   "tiiYieldOnAvgCost": 40,
+   "tiiYieldOnAvgCost": 3,
    "universe": 54
   }
  },
- "finishedAt": "2026-10-25T12:22:46.611Z",
- "durationSeconds": 68
+ "finishedAt": "2026-11-01T14:03:44.719Z",
+ "durationSeconds": 71
 }
