@@ -18,41 +18,41 @@
    "name": "Apple Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-27",
+   "periodEnd": "2026-09-26",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
-   "form": "10-Q",
-   "filed": "2026-07-31",
-   "accession": "0000320193-26-000020",
+   "form": "10-K",
+   "filed": "2026-11-03",
+   "accession": "0000320193-26-000026",
    "leverage": {
-    "ebitda": 167959000000,
-    "ebit": 154859000000,
-    "debtTotal": 82347000000,
-    "netDebt": 19948000000,
-    "bookEquity": 107520000000,
-    "debtToEbitda": 0.49028036604171255,
-    "netDebtToEbitda": 0.11876708006120541,
-    "ffo": 142030000000,
-    "ffoToDebt": 1.7247744301553183,
+    "ebitda": 171486000000,
+    "ebit": 158063000000,
+    "debtTotal": 78114000000,
+    "netDebt": 21392000000,
+    "bookEquity": 112093000000,
+    "debtToEbitda": 0.45551240334487947,
+    "netDebtToEbitda": 0.12474487713282717,
+    "ffo": 145598000000,
+    "ffoToDebt": 1.8639168394910004,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 167959000000,
-      "capex": 10041000000,
-      "cashTaxes": 26976000000,
+      "ebitda": 171486000000,
+      "capex": 9041000000,
+      "cashTaxes": 27062000000,
       "cashInterest": null,
-      "mandatoryAmortization": 12393000000
+      "mandatoryAmortization": 9991000000
      }
     },
-    "fcf": 136683000000,
-    "fcfToDebt": 1.6598418885933914,
+    "fcf": 136056000000,
+    "fcfToDebt": 1.7417620400952454,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.49028036604171255,
+     "value": 0.45551240334487947,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -61,7 +61,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.11876708006120541,
+     "value": 0.12474487713282717,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -70,7 +70,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 1.7247744301553183,
+     "value": 1.8639168394910004,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -103,34 +103,34 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 1.0097196339582875,
-    "ebitdaDeclinePctToNext": 0.6731464226388583,
+    "turnsToNext": 1.0444875966551206,
+    "ebitdaDeclinePctToNext": 0.696325064436747,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
-    "nextTwelveMonths": 12393000000,
-    "yearTwo": 10078000000,
-    "yearThree": 9300000000,
-    "yearFour": 5235000000,
-    "yearFive": 4972000000,
-    "afterYearFive": 49303000000,
+    "nextTwelveMonths": 9991000000,
+    "yearTwo": 9300000000,
+    "yearThree": 5175000000,
+    "yearFour": 4956000000,
+    "yearFive": 3750000000,
+    "afterYearFive": 45506000000,
     "tagged": true,
-    "asOf": "2025-09-27"
+    "asOf": "2026-09-26"
    },
    "liquidity": {
-    "cash": 39544000000,
+    "cash": 36305000000,
     "revolverCapacity": null,
-    "ltmFcf": 136683000000,
-    "nextTwelveMonthMaturities": 12393000000,
-    "leasePaymentsDue": 1967000000,
-    "runwayCoverage": 12.272075208913648
+    "ltmFcf": 136056000000,
+    "nextTwelveMonthMaturities": 9991000000,
+    "leasePaymentsDue": 1980000000,
+    "runwayCoverage": 14.398212346504051
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 71340000000,
+    "carryingValue": 68208000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -142,11 +142,9 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — interest expense is not tagged, so neither DebtWeightedAverageInterestRate nor the interest-over-average-debt fallback is available",
-    "maturity ladder is from the latest 10-K (2025-09-27); not retagged in the 2026-06-27 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
-    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-09-27); not retagged in the 2026-06-27 quarter"
+    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator"
    ]
   },
   "ABBV": {
@@ -158,18 +156,18 @@
    "name": "AbbVie Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-03",
-   "accession": "0001551152-26-000026",
+   "filed": "2026-11-03",
+   "accession": "0001551152-26-000037",
    "leverage": {
     "ebitda": null,
     "ebit": null,
-    "debtTotal": 70822000000,
-    "netDebt": 64253000000,
-    "bookEquity": -5888000000,
+    "debtTotal": 80903000000,
+    "netDebt": 70129000000,
+    "bookEquity": -4538000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
@@ -214,7 +212,7 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6569000000,
+    "cash": 10774000000,
     "revolverCapacity": null,
     "ltmFcf": null,
     "nextTwelveMonthMaturities": 6000000000,
@@ -223,7 +221,7 @@
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 62481000000,
+    "carryingValue": 72230000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -234,7 +232,7 @@
    "notes": [
     "EBITDA is not computable this period: operating income (or pretax income plus interest expense) and depreciation & amortization are not both tagged, even against the latest 10-K",
     "cost of debt: not disclosed — interest expense is not tagged, so neither DebtWeightedAverageInterestRate nor the interest-over-average-debt fallback is available",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "operating lease payments due not tagged; liquidity runway is not computed without it"
    ]
@@ -248,41 +246,41 @@
    "name": "ABBOTT LABORATORIES",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-03-31",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-04-29",
-   "accession": "0001628280-26-028357",
+   "filed": "2026-11-04",
+   "accession": "0001628280-26-070154",
    "leverage": {
-    "ebitda": 9184000000,
-    "ebit": 7705000000,
-    "debtTotal": 34047000000,
-    "netDebt": 26752000000,
-    "bookEquity": 52701000000,
-    "debtToEbitda": 3.7072081881533103,
-    "netDebtToEbitda": 2.912891986062718,
-    "ffo": 7755000000,
-    "ffoToDebt": 0.227773372103269,
-    "interestExpense": 536000000,
-    "interestCoverage": 14.375,
+    "ebitda": 8215000000,
+    "ebit": 6647000000,
+    "debtTotal": 31159000000,
+    "netDebt": 26861000000,
+    "bookEquity": 51623000000,
+    "debtToEbitda": 3.792939744370055,
+    "netDebtToEbitda": 3.269750456482045,
+    "ffo": 6269000000,
+    "ffoToDebt": 0.20119387656856766,
+    "interestExpense": 995000000,
+    "interestCoverage": 6.680402010050251,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9184000000,
-      "capex": 2086000000,
+      "ebitda": 8215000000,
+      "capex": 2098000000,
       "cashTaxes": 1861000000,
       "cashInterest": null,
       "mandatoryAmortization": 3000000000
      }
     },
-    "fcf": 7378000000,
-    "fcfToDebt": 0.21670044350456721,
+    "fcf": 6757000000,
+    "fcfToDebt": 0.21685548316698225,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 3.7072081881533103,
+     "value": 3.792939744370055,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -291,16 +289,16 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 2.912891986062718,
+     "value": 3.269750456482045,
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 2,
-      "max": 3
+      "key": "significant",
+      "label": "Significant",
+      "min": 3,
+      "max": 4
      }
     },
     "ffoToDebt": {
-     "value": 0.227773372103269,
+     "value": 0.20119387656856766,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -333,8 +331,8 @@
      "min": 4,
      "max": 5
     },
-    "turnsToNext": 0.2927918118466897,
-    "ebitdaDeclinePctToNext": 0.07319795296167242,
+    "turnsToNext": 0.207060255629945,
+    "ebitdaDeclinePctToNext": 0.05176506390748625,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -351,20 +349,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6803000000,
+    "cash": 4052000000,
     "revolverCapacity": null,
-    "ltmFcf": 7378000000,
+    "ltmFcf": 6757000000,
     "nextTwelveMonthMaturities": 3000000000,
     "leasePaymentsDue": 316000000,
-    "runwayCoverage": 4.276537997587455
+    "runwayCoverage": 3.2596501809408926
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 29638000000,
+    "carryingValue": 29451000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.02282016348773842,
+    "value": 0.031207364310693618,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -372,11 +370,11 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-03-31 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-03-31 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "ACN": {
@@ -930,35 +928,35 @@
    "name": "AFLAC INC",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-07",
-   "accession": "0001628280-26-054618",
+   "filed": "2026-11-05",
+   "accession": "0001628280-26-070776",
    "leverage": {
-    "ebitda": 6061000000,
-    "ebit": 6025000000,
+    "ebitda": 4579000000,
+    "ebit": 4543000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 30312000000,
+    "bookEquity": 29283000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 239000000,
-    "interestCoverage": 25.209205020920503,
+    "interestExpense": 251000000,
+    "interestCoverage": 18.099601593625497,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 6061000000,
+      "ebitda": 4579000000,
       "capex": null,
-      "cashTaxes": 924000000,
-      "cashInterest": 219000000,
+      "cashTaxes": 766000000,
+      "cashInterest": 226000000,
       "mandatoryAmortization": 700000000
      }
     },
-    "fcf": 2647000000,
+    "fcf": 2592000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -986,9 +984,9 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6120000000,
+    "cash": 5623000000,
     "revolverCapacity": null,
-    "ltmFcf": 2647000000,
+    "ltmFcf": 2592000000,
     "nextTwelveMonthMaturities": 700000000,
     "leasePaymentsDue": null,
     "runwayCoverage": null
@@ -1005,9 +1003,9 @@
    },
    "notes": [
     "total interest-bearing debt (short-term plus long-term) not tagged; net debt and every leverage ratio built on it are not computed",
-    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-31); not tagged in the 2026-06-30 trailing-twelve-month window",
+    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-31); not tagged in the 2026-09-30 trailing-twelve-month window",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "operating lease payments due not tagged; liquidity runway is not computed without it"
@@ -1022,49 +1020,49 @@
    "name": "Arthur J. Gallagher & Co.",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001628280-26-053489",
+   "filed": "2026-11-05",
+   "accession": "0001628280-26-070650",
    "leverage": {
-    "ebitda": 3965000000,
-    "ebit": 2631000000,
-    "debtTotal": 13475000000,
-    "netDebt": 13475000000,
-    "bookEquity": 23747000000,
-    "debtToEbitda": 3.398486759142497,
-    "netDebtToEbitda": 3.398486759142497,
-    "ffo": 2902000000,
-    "ffoToDebt": 0.2153617810760668,
-    "interestExpense": 649000000,
-    "interestCoverage": 4.053929121725732,
+    "ebitda": 4214000000,
+    "ebit": 2807000000,
+    "debtTotal": 12743000000,
+    "netDebt": 12743000000,
+    "bookEquity": 24071000000,
+    "debtToEbitda": 3.023967726625534,
+    "netDebtToEbitda": 3.023967726625534,
+    "ffo": 3106000000,
+    "ffoToDebt": 0.24374166208899004,
+    "interestExpense": 656000000,
+    "interestCoverage": 4.278963414634147,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 3965000000,
-      "capex": 164000000,
-      "cashTaxes": 409000000,
-      "cashInterest": 685000000,
+      "ebitda": 4214000000,
+      "capex": 175000000,
+      "cashTaxes": 445000000,
+      "cashInterest": 664000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 2285000000,
-    "fcfToDebt": 0.16957328385899814,
+    "fcf": 2888000000,
+    "fcfToDebt": 0.2266342305579534,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 3.398486759142497,
+     "value": 3.023967726625534,
      "band": null
     },
     "netDebtToEbitda": {
-     "value": 3.398486759142497,
+     "value": 3.023967726625534,
      "band": null
     },
     "ffoToDebt": {
-     "value": 0.2153617810760668,
+     "value": 0.24374166208899004,
      "band": null
     },
     "worse": {
@@ -1089,14 +1087,14 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 2285000000,
+    "ltmFcf": 2888000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 173000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 11955000000,
+    "carryingValue": 11735000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -1113,7 +1111,7 @@
     "fixed-charge coverage not computed: next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "ALL": {
@@ -1125,18 +1123,18 @@
    "name": "ALLSTATE CORP",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0000899051-26-000118",
+   "filed": "2026-11-04",
+   "accession": "0000899051-26-000157",
    "leverage": {
     "ebitda": null,
     "ebit": null,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 33678000000,
+    "bookEquity": 32292000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
@@ -1190,7 +1188,7 @@
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 7492000000,
+    "carryingValue": 7494000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -1202,10 +1200,10 @@
     "total interest-bearing debt: only one of short-term and long-term debt is tagged this period, so the combined figure covers just that one leg and is not published as a total; net debt and every leverage ratio built on it are not computed",
     "EBITDA is not computable this period: operating income (or pretax income plus interest expense) and depreciation & amortization are not both tagged, even against the latest 10-K",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "AMAT": {
@@ -1352,41 +1350,41 @@
    "name": "ADVANCED MICRO DEVICES INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-27",
+   "periodEnd": "2026-09-26",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0000002488-26-000123",
+   "filed": "2026-11-04",
+   "accession": "0000002488-26-000191",
    "leverage": {
-    "ebitda": 7009000000,
-    "ebit": 6488000000,
-    "debtTotal": 3226000000,
-    "netDebt": -9885000000,
-    "bookEquity": 67224000000,
-    "debtToEbitda": 0.4602653730917392,
-    "netDebtToEbitda": -1.4103295762590955,
+    "ebitda": 8571000000,
+    "ebit": 8050000000,
+    "debtTotal": 7079000000,
+    "netDebt": -8697000000,
+    "bookEquity": 68389000000,
+    "debtToEbitda": 0.8259246295648116,
+    "netDebtToEbitda": -1.0147007350367518,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 147000000,
-    "interestCoverage": 44.136054421768705,
+    "interestExpense": 172000000,
+    "interestCoverage": 46.80232558139535,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 7009000000,
-      "capex": 1677000000,
-      "cashTaxes": 1098000000,
+      "ebitda": 8571000000,
+      "capex": 2067000000,
+      "cashTaxes": 390000000,
       "cashInterest": null,
       "mandatoryAmortization": 875000000
      }
     },
-    "fcf": 8403000000,
-    "fcfToDebt": 2.6047737135771856,
+    "fcf": 7056000000,
+    "fcfToDebt": 0.9967509535245092,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.4602653730917392,
+     "value": 0.8259246295648116,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -1395,7 +1393,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": -1.4103295762590955,
+     "value": -1.0147007350367518,
      "band": null
     },
     "ffoToDebt": null,
@@ -1424,8 +1422,8 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 1.0397346269082608,
-    "ebitdaDeclinePctToNext": 0.6931564179388405,
+    "turnsToNext": 0.6740753704351884,
+    "ebitdaDeclinePctToNext": 0.4493835802901256,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -1442,31 +1440,30 @@
     "asOf": "2025-12-27"
    },
    "liquidity": {
-    "cash": 5086000000,
+    "cash": 7404000000,
     "revolverCapacity": null,
-    "ltmFcf": 8403000000,
+    "ltmFcf": 7056000000,
     "nextTwelveMonthMaturities": 875000000,
-    "leasePaymentsDue": 192000000,
-    "runwayCoverage": 12.641986879100282
+    "leasePaymentsDue": 112000000,
+    "runwayCoverage": 14.650455927051672
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 2351000000,
+    "carryingValue": 7079000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.045581395348837206,
+    "value": 0.03338185346918971,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
    "notes": [
-    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-27); not tagged in the 2026-06-27 trailing-twelve-month window",
+    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-27); not tagged in the 2026-09-26 trailing-twelve-month window",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-27); not retagged in the 2026-06-27 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-27); not retagged in the 2026-09-26 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
-    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-27); not retagged in the 2026-06-27 quarter"
+    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator"
    ]
   },
   "AMGN": {
@@ -1478,41 +1475,41 @@
    "name": "AMGEN INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0000318154-26-000126",
+   "filed": "2026-11-04",
+   "accession": "0000318154-26-000155",
    "leverage": {
-    "ebitda": 16324000000,
-    "ebit": 11426000000,
-    "debtTotal": 57304000000,
-    "netDebt": 43315000000,
-    "bookEquity": 11688000000,
-    "debtToEbitda": 3.510414114187699,
-    "netDebtToEbitda": 2.653455035530507,
-    "ffo": 13641000000,
-    "ffoToDebt": 0.23804620968867793,
-    "interestExpense": 2668000000,
-    "interestCoverage": 4.282608695652174,
+    "ebitda": 17509000000,
+    "ebit": 12610000000,
+    "debtTotal": 54007000000,
+    "netDebt": 40817000000,
+    "bookEquity": 14352000000,
+    "debtToEbitda": 3.0845279570506596,
+    "netDebtToEbitda": 2.3312010965789023,
+    "ffo": 14290000000,
+    "ffoToDebt": 0.26459533023496956,
+    "interestExpense": 2636000000,
+    "interestCoverage": 4.783763277693475,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 16324000000,
-      "capex": 2303000000,
-      "cashTaxes": 1544000000,
+      "ebitda": 17509000000,
+      "capex": 2454000000,
+      "cashTaxes": 1661000000,
       "cashInterest": null,
       "mandatoryAmortization": 4571000000
      }
     },
-    "fcf": 10175000000,
-    "fcfToDebt": 0.1775617757922658,
+    "fcf": 9581000000,
+    "fcfToDebt": 0.17740292924991205,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 3.510414114187699,
+     "value": 3.0845279570506596,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -1521,7 +1518,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 2.653455035530507,
+     "value": 2.3312010965789023,
      "band": {
       "key": "intermediate",
       "label": "Intermediate",
@@ -1530,7 +1527,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 0.23804620968867793,
+     "value": 0.26459533023496956,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -1563,8 +1560,8 @@
      "min": 4,
      "max": 5
     },
-    "turnsToNext": 0.4895858858123008,
-    "ebitdaDeclinePctToNext": 0.1223964714530752,
+    "turnsToNext": 0.9154720429493404,
+    "ebitdaDeclinePctToNext": 0.2288680107373351,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -1581,20 +1578,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 13989000000,
+    "cash": 13190000000,
     "revolverCapacity": null,
-    "ltmFcf": 10175000000,
+    "ltmFcf": 9581000000,
     "nextTwelveMonthMaturities": 4571000000,
     "leasePaymentsDue": 148000000,
-    "runwayCoverage": 5.120576393303666
+    "runwayCoverage": 4.825386734477644
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 51859000000,
+    "carryingValue": 51609000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.04655098711472864,
+    "value": 0.047362794332994944,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -1602,11 +1599,11 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "AMT": {
@@ -1854,35 +1851,35 @@
    "name": "Arista Networks, Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001596532-26-000175",
+   "filed": "2026-11-04",
+   "accession": "0001596532-26-000254",
    "leverage": {
-    "ebitda": 4639600000,
-    "ebit": 4546900000,
+    "ebitda": 5304200000,
+    "ebit": 5211100000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 14797700000,
+    "bookEquity": 16446700000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 4137300000,
+    "ffo": 4845100000,
     "ffoToDebt": null,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 4639600000,
-      "capex": 151300000,
-      "cashTaxes": 945600000,
+      "ebitda": 5304200000,
+      "capex": 221900000,
+      "cashTaxes": 1076600000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 5155300000,
+    "fcf": 5017400000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "total interest-bearing debt not tagged, so leverage through EBITDA is not computed"
    },
@@ -1910,9 +1907,9 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 2290200000,
+    "cash": 2288100000,
     "revolverCapacity": null,
-    "ltmFcf": 5155300000,
+    "ltmFcf": 5017400000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 22100000,
     "runwayCoverage": null
@@ -1936,7 +1933,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is not tagged; next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "AON": {
@@ -2617,41 +2614,41 @@
    "name": "Booking Holdings Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0001075531-26-000037",
+   "filed": "2026-11-03",
+   "accession": "0001075531-26-000045",
    "leverage": {
-    "ebitda": 9855000000,
-    "ebit": 9284000000,
-    "debtTotal": 20180000000,
-    "netDebt": 2966000000,
-    "bookEquity": -10783000000,
-    "debtToEbitda": 2.047691527143582,
-    "netDebtToEbitda": 0.30096397767630645,
+    "ebitda": 9813000000,
+    "ebit": 9219000000,
+    "debtTotal": 20061000000,
+    "netDebt": 4247000000,
+    "bookEquity": -10407000000,
+    "debtToEbitda": 2.044328951391012,
+    "netDebtToEbitda": 0.43279323346581067,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 1103000000,
-    "interestCoverage": 8.417044424297371,
+    "interestExpense": 1113000000,
+    "interestCoverage": 8.283018867924529,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9855000000,
-      "capex": 320000000,
-      "cashTaxes": 2082000000,
-      "cashInterest": 1117000000,
+      "ebitda": 9813000000,
+      "capex": 324000000,
+      "cashTaxes": 2067000000,
+      "cashInterest": 1076000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 9539000000,
-    "fcfToDebt": 0.4726957383548067,
+    "fcf": 9237000000,
+    "fcfToDebt": 0.4604456407955735,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 2.047691527143582,
+     "value": 2.044328951391012,
      "band": {
       "key": "intermediate",
       "label": "Intermediate",
@@ -2660,7 +2657,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.30096397767630645,
+     "value": 0.43279323346581067,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -2694,8 +2691,8 @@
      "min": 3,
      "max": 4
     },
-    "turnsToNext": 0.952308472856418,
-    "ebitdaDeclinePctToNext": 0.317436157618806,
+    "turnsToNext": 0.9556710486089881,
+    "ebitdaDeclinePctToNext": 0.31855701620299604,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -2712,20 +2709,20 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 17214000000,
+    "cash": 15814000000,
     "revolverCapacity": null,
-    "ltmFcf": 9539000000,
+    "ltmFcf": 9237000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 137000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 18180000000,
+    "carryingValue": 18074000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.05716062498380535,
+    "value": 0.05531671678139211,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -2736,7 +2733,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "BLK": {
@@ -2748,35 +2745,35 @@
    "name": "BlackRock, Inc.",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0001193125-26-337177",
+   "filed": "2026-11-04",
+   "accession": "0001193125-26-447043",
    "leverage": {
-    "ebitda": 9542000000,
-    "ebit": 8891000000,
+    "ebitda": 9955000000,
+    "ebit": 9264000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 57840000000,
+    "bookEquity": 63925000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 7227000000,
+    "ffo": 7603000000,
     "ffoToDebt": null,
-    "interestExpense": 543000000,
-    "interestCoverage": 16.373848987108655,
+    "interestExpense": 542000000,
+    "interestCoverage": 17.092250922509226,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9542000000,
-      "capex": 423000000,
-      "cashTaxes": 2035000000,
+      "ebitda": 9955000000,
+      "capex": 446000000,
+      "cashTaxes": 2289000000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 3515000000,
+    "fcf": 4784000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -2804,17 +2801,17 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 10492000000,
+    "cash": 12877000000,
     "revolverCapacity": null,
-    "ltmFcf": 3515000000,
+    "ltmFcf": 4784000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 237000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 12343000000,
-    "carryingValue": 12744000000,
-    "markPct": 0.96853421217828
+    "fairValue": 11735000000,
+    "carryingValue": 12740000000,
+    "markPct": 0.9211145996860283
    },
    "costOfDebt": {
     "value": null,
@@ -2830,7 +2827,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it; next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "BNY": {
@@ -3131,18 +3128,18 @@
    "name": "CATERPILLAR INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0000018230-26-000046",
+   "filed": "2026-11-04",
+   "accession": "0000018230-26-000057",
    "leverage": {
-    "ebitda": 15471000000,
-    "ebit": 13092000000,
+    "ebitda": 16678000000,
+    "ebit": 14254000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 19394000000,
+    "bookEquity": 21482000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
@@ -3152,14 +3149,14 @@
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 15471000000,
-      "capex": 2871000000,
-      "cashTaxes": 3273000000,
+      "ebitda": 16678000000,
+      "capex": 2910000000,
+      "cashTaxes": 3405000000,
       "cashInterest": null,
       "mandatoryAmortization": 7120000000
      }
     },
-    "fcf": 10698000000,
+    "fcf": 11274000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "total interest-bearing debt not tagged, so leverage through EBITDA is not computed"
    },
@@ -3187,12 +3184,12 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6713000000,
+    "cash": 7929000000,
     "revolverCapacity": null,
-    "ltmFcf": 10698000000,
+    "ltmFcf": 11274000000,
     "nextTwelveMonthMaturities": 7120000000,
     "leasePaymentsDue": 183000000,
-    "runwayCoverage": 2.3840887306586334
+    "runwayCoverage": 2.629467342188142
    },
    "debtFairValue": {
     "fairValue": null,
@@ -3208,11 +3205,11 @@
     "total interest-bearing debt (short-term plus long-term) not tagged; net debt and every leverage ratio built on it are not computed",
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "cost of debt: not disclosed — interest expense is not tagged, so neither DebtWeightedAverageInterestRate nor the interest-over-average-debt fallback is available",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "CB": {
@@ -3557,73 +3554,73 @@
    "name": "CHARTER COMMUNICATIONS, INC. /MO/",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-07-24",
-   "accession": "0001091667-26-000052",
+   "filed": "2026-11-06",
+   "accession": "0001091667-26-000073",
    "leverage": {
-    "ebitda": 21425000000,
-    "ebit": 12663000000,
-    "debtTotal": 93959000000,
-    "netDebt": 93450000000,
-    "bookEquity": 21901000000,
-    "debtToEbitda": 4.3854842473745625,
-    "netDebtToEbitda": 4.361726954492416,
-    "ffo": 13686000000,
-    "ffoToDebt": 0.14565927691865602,
+    "ebitda": 15229000000,
+    "ebit": 6006000000,
+    "debtTotal": 107052000000,
+    "netDebt": 106479000000,
+    "bookEquity": 29820000000,
+    "debtToEbitda": 7.029483222798608,
+    "netDebtToEbitda": 6.9918576400288925,
+    "ffo": 10613000000,
+    "ffoToDebt": 0.09913873631506184,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
-     "value": 1.235053235053235,
+     "value": 0.41570327552986513,
      "inputs": {
-      "ebitda": 21425000000,
-      "capex": 12112000000,
-      "cashTaxes": 1773000000,
-      "cashInterest": 5050000000,
+      "ebitda": 15229000000,
+      "capex": 12088000000,
+      "cashTaxes": 552000000,
+      "cashInterest": 5173000000,
       "mandatoryAmortization": 1055000000
      }
     },
-    "fcf": 4358000000,
-    "fcfToDebt": 0.046381932545046245,
+    "fcf": 3929000000,
+    "fcfToDebt": 0.03670178978440384,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 4.3854842473745625,
+     "value": 7.029483222798608,
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 4,
-      "max": 5
+      "key": "highlyLeveraged",
+      "label": "Highly leveraged",
+      "min": 5,
+      "max": null
      }
     },
     "netDebtToEbitda": {
-     "value": 4.361726954492416,
+     "value": 6.9918576400288925,
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 4,
-      "max": 5
+      "key": "highlyLeveraged",
+      "label": "Highly leveraged",
+      "min": 5,
+      "max": null
      }
     },
     "ffoToDebt": {
-     "value": 0.14565927691865602,
+     "value": 0.09913873631506184,
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 0.12,
-      "max": 0.2
+      "key": "highlyLeveraged",
+      "label": "Highly leveraged",
+      "min": null,
+      "max": 0.12
      }
     },
     "worse": {
      "basis": "debtToEbitda",
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 4,
-      "max": 5
+      "key": "highlyLeveraged",
+      "label": "Highly leveraged",
+      "min": 5,
+      "max": null
      },
      "agree": true,
      "note": null
@@ -3631,22 +3628,17 @@
    },
    "covenantHeadroom": {
     "currentBand": {
-     "key": "aggressive",
-     "label": "Aggressive",
-     "min": 4,
-     "max": 5
-    },
-    "nextBand": {
      "key": "highlyLeveraged",
      "label": "Highly leveraged",
      "min": 5,
      "max": null
     },
-    "turnsToNext": 0.6145157526254375,
-    "ebitdaDeclinePctToNext": 0.12290315052508749,
+    "nextBand": null,
+    "turnsToNext": null,
+    "ebitdaDeclinePctToNext": null,
     "guidanceLine": 6,
-    "turnsToGuidanceLine": 1.6145157526254375,
-    "ebitdaDeclinePctToGuidanceLine": 0.26908595877090624
+    "turnsToGuidanceLine": -1.029483222798608,
+    "ebitdaDeclinePctToGuidanceLine": -0.1715805371331013
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
@@ -3660,17 +3652,17 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 509000000,
+    "cash": 573000000,
     "revolverCapacity": null,
-    "ltmFcf": 4358000000,
+    "ltmFcf": 3929000000,
     "nextTwelveMonthMaturities": 1055000000,
     "leasePaymentsDue": 371000000,
-    "runwayCoverage": 3.4130434782608696
+    "runwayCoverage": 3.1570827489481066
    },
    "debtFairValue": {
-    "fairValue": 83550000000,
-    "carryingValue": 92960000000,
-    "markPct": 0.8987736660929432
+    "fairValue": 92622000000,
+    "carryingValue": 105062000000,
+    "markPct": 0.88159372560964
    },
    "costOfDebt": {
     "value": null,
@@ -3681,10 +3673,10 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — interest expense is not tagged, so neither DebtWeightedAverageInterestRate nor the interest-over-average-debt fallback is available",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "CIFR": {
@@ -3696,43 +3688,43 @@
    "name": "Cipher Digital Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0001819989-26-000041",
+   "filed": "2026-11-02",
+   "accession": "0001819989-26-000050",
    "leverage": {
-    "ebitda": -381538000,
-    "ebit": -531337000,
-    "debtTotal": 5541350000,
-    "netDebt": 4709521000,
-    "bookEquity": 562057000,
+    "ebitda": -456564000,
+    "ebit": -565635000,
+    "debtTotal": 5559878000,
+    "netDebt": 4903869000,
+    "bookEquity": 600255000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": -969534000,
-    "ffoToDebt": -0.17496350167377986,
-    "interestExpense": 160539000,
-    "interestCoverage": -3.3097066756364497,
+    "ffo": -975374000,
+    "ffoToDebt": -0.17543082779873947,
+    "interestExpense": 218247000,
+    "interestCoverage": -2.5917194738072,
     "fixedChargeCoverage": {
-     "value": null,
+     "value": -10.084694357391506,
      "inputs": {
-      "ebitda": -381538000,
-      "capex": 1233937000,
-      "cashTaxes": -3600000,
-      "cashInterest": null,
-      "mandatoryAmortization": 217105000
+      "ebitda": -456564000,
+      "capex": 2742193000,
+      "cashTaxes": -3351000,
+      "cashInterest": 127996000,
+      "mandatoryAmortization": 188861000
      }
     },
-    "fcf": -1490427000,
-    "fcfToDebt": -0.26896460248856324,
+    "fcf": -3079819000,
+    "fcfToDebt": -0.5539364352958824,
     "leverageNotComputableReason": "EBITDA is zero or negative this period, so leverage through EBITDA is not meaningful and is not computed"
    },
    "spBand": {
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffoToDebt": {
-     "value": -0.17496350167377986,
+     "value": -0.17543082779873947,
      "band": {
       "key": "highlyLeveraged",
       "label": "Highly leveraged",
@@ -3754,31 +3746,31 @@
    },
    "covenantHeadroom": null,
    "maturityLadder": {
-    "remainderOfFiscalYear": 18476000,
-    "nextTwelveMonths": 217105000,
-    "yearTwo": 296291000,
-    "yearThree": 300978000,
-    "yearFour": 1557594000,
+    "remainderOfFiscalYear": 40000,
+    "nextTwelveMonths": 188861000,
+    "yearTwo": 295095000,
+    "yearThree": 299631000,
+    "yearFour": 1606517000,
     "yearFive": null,
     "afterYearFive": null,
     "tagged": true,
-    "asOf": "2026-06-30"
+    "asOf": "2026-09-30"
    },
    "liquidity": {
-    "cash": 831829000,
+    "cash": 656009000,
     "revolverCapacity": null,
-    "ltmFcf": -1490427000,
-    "nextTwelveMonthMaturities": 217105000,
-    "leasePaymentsDue": 5417000,
+    "ltmFcf": -3079819000,
+    "nextTwelveMonthMaturities": 188861000,
+    "leasePaymentsDue": 3546000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 5446866000,
+    "carryingValue": 5447174000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.0312531543660222,
+    "value": 0.039319433850020916,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -3789,7 +3781,6 @@
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "the income-tax line was a benefit (negative) this period, which flows through the fixed-charge-coverage proxy as a reduction in the charge, not a tax paid",
-    "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "liquidity runway is not computed: the numerator (cash, revolver capacity and trailing-twelve-month free cash flow) is zero or negative"
    ]
@@ -4033,49 +4024,49 @@
    "name": "CAPITAL ONE FINANCIAL CORP",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-07-28",
-   "accession": "0000927628-26-000089",
+   "filed": "2026-11-03",
+   "accession": "0000927628-26-000152",
    "leverage": {
-    "ebitda": 68919000000,
-    "ebit": 62387000000,
-    "debtTotal": 45371000000,
-    "netDebt": 45371000000,
-    "bookEquity": 113793000000,
-    "debtToEbitda": 0.6583235392272088,
-    "netDebtToEbitda": 0.6583235392272088,
-    "ffo": 17052000000,
-    "ffoToDebt": 0.3758347843336052,
-    "interestExpense": 49389000000,
-    "interestCoverage": 1.263176010852619,
+    "ebitda": 69325000000,
+    "ebit": 63059000000,
+    "debtTotal": 49774000000,
+    "netDebt": 49774000000,
+    "bookEquity": 109656000000,
+    "debtToEbitda": 0.7179805265055896,
+    "netDebtToEbitda": 0.7179805265055896,
+    "ffo": 17133000000,
+    "ffoToDebt": 0.34421585566761764,
+    "interestExpense": 49871000000,
+    "interestCoverage": 1.2644422610334662,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 68919000000,
-      "capex": 1751000000,
-      "cashTaxes": 2850000000,
-      "cashInterest": 16223000000,
+      "ebitda": 69325000000,
+      "capex": 1756000000,
+      "cashTaxes": 2694000000,
+      "cashInterest": 15956000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 29701000000,
-    "fcfToDebt": 0.6546252011196579,
+    "fcf": 26254000000,
+    "fcfToDebt": 0.527464137903323,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.6583235392272088,
+     "value": 0.7179805265055896,
      "band": null
     },
     "netDebtToEbitda": {
-     "value": 0.6583235392272088,
+     "value": 0.7179805265055896,
      "band": null
     },
     "ffoToDebt": {
-     "value": 0.3758347843336052,
+     "value": 0.34421585566761764,
      "band": null
     },
     "worse": {
@@ -4100,14 +4091,14 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 29701000000,
+    "ltmFcf": 26254000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 254000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 44677000000,
+    "carryingValue": 47662000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -4124,7 +4115,7 @@
     "fixed-charge coverage not computed: next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "COP": {
@@ -4136,22 +4127,22 @@
    "name": "CONOCOPHILLIPS",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0001163165-26-000032",
+   "filed": "2026-11-05",
+   "accession": "0001163165-26-000045",
    "leverage": {
     "ebitda": null,
     "ebit": null,
-    "debtTotal": 23290000000,
-    "netDebt": 15598000000,
-    "bookEquity": 65349000000,
+    "debtTotal": 23262000000,
+    "netDebt": 13333000000,
+    "bookEquity": 65991000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 21087000000,
-    "ffoToDebt": 0.9054100472305711,
+    "ffo": 23450000000,
+    "ffoToDebt": 1.0080818502278395,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
@@ -4159,20 +4150,20 @@
      "inputs": {
       "ebitda": null,
       "capex": null,
-      "cashTaxes": 5336000000,
-      "cashInterest": 795000000,
+      "cashTaxes": 6115000000,
+      "cashInterest": 703000000,
       "mandatoryAmortization": 713000000
      }
     },
-    "fcf": 21925000000,
-    "fcfToDebt": 0.9413911550021469,
+    "fcf": 23242000000,
+    "fcfToDebt": 0.999140228699166,
     "leverageNotComputableReason": "EBITDA is not computable this period (operating income and depreciation & amortization not both tagged)"
    },
    "spBand": {
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffoToDebt": {
-     "value": 0.9054100472305711,
+     "value": 1.0080818502278395,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -4205,16 +4196,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6574000000,
+    "cash": 7765000000,
     "revolverCapacity": null,
-    "ltmFcf": 21925000000,
+    "ltmFcf": 23242000000,
     "nextTwelveMonthMaturities": 713000000,
     "leasePaymentsDue": 417000000,
-    "runwayCoverage": 25.220353982300885
+    "runwayCoverage": 27.439823008849558
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 22828000000,
+    "carryingValue": 22384000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -4226,10 +4217,10 @@
     "EBITDA is not computable this period: operating income (or pretax income plus interest expense) and depreciation & amortization are not both tagged, even against the latest 10-K",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — interest expense is not tagged, so neither DebtWeightedAverageInterestRate nor the interest-over-average-debt fallback is available",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "COST": {
@@ -4823,35 +4814,35 @@
    "name": "CHEVRON CORP",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0000093410-26-000167",
+   "filed": "2026-11-05",
+   "accession": "0000093410-26-000200",
    "leverage": {
-    "ebitda": 55626000000,
-    "ebit": 32071000000,
+    "ebitda": 64262000000,
+    "ebit": 40216000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 195558000000,
+    "bookEquity": 199977000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 44146000000,
+    "ffo": 51022000000,
     "ffoToDebt": null,
-    "interestExpense": 1428000000,
-    "interestCoverage": 22.458683473389357,
+    "interestExpense": 1362000000,
+    "interestCoverage": 29.527165932452277,
     "fixedChargeCoverage": {
-     "value": 7.643528761061947,
+     "value": 9.40043057050592,
      "inputs": {
-      "ebitda": 55626000000,
-      "capex": 18309000000,
-      "cashTaxes": 9678000000,
-      "cashInterest": 1271000000,
+      "ebitda": 64262000000,
+      "capex": 17876000000,
+      "cashTaxes": 11454000000,
+      "cashInterest": 1371000000,
       "mandatoryAmortization": 2345000000
      }
     },
-    "fcf": 27012000000,
+    "fcf": 34074000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "only one of short-term and long-term debt is tagged this period, so the total is not trustworthy and leverage through EBITDA is not computed"
    },
@@ -4881,7 +4872,7 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 27012000000,
+    "ltmFcf": 34074000000,
     "nextTwelveMonthMaturities": 2345000000,
     "leasePaymentsDue": 2017000000,
     "runwayCoverage": null
@@ -4901,11 +4892,11 @@
     "operating income not tagged; EBITDA this period is pretax income plus interest expense plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — total interest-bearing debt is not reliably tagged this period, so the interest-over-average-debt fallback has no denominator",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "DDOG": {
@@ -4917,35 +4908,35 @@
    "name": "Datadog, Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0001628280-26-054458",
+   "filed": "2026-11-04",
+   "accession": "0001628280-26-070292",
    "leverage": {
-    "ebitda": 78429000,
-    "ebit": 16329000,
+    "ebitda": 164044000,
+    "ebit": 96844000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 4367160000,
+    "bookEquity": 4715812000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 239684000,
+    "ffo": 329215000,
     "ffoToDebt": null,
-    "interestExpense": 11395000,
-    "interestCoverage": 1.4329969284774025,
+    "interestExpense": 12209000,
+    "interestCoverage": 7.932181177819642,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 78429000,
-      "capex": 46925000,
-      "cashTaxes": 22216000,
+      "ebitda": 164044000,
+      "capex": 41011000,
+      "cashTaxes": 26697000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 1182109000,
+    "fcf": 1226504000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "total interest-bearing debt not tagged, so leverage through EBITDA is not computed"
    },
@@ -4973,11 +4964,11 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 434957000,
+    "cash": 881230000,
     "revolverCapacity": null,
-    "ltmFcf": 1182109000,
+    "ltmFcf": 1226504000,
     "nextTwelveMonthMaturities": null,
-    "leasePaymentsDue": 60100000,
+    "leasePaymentsDue": 65373000,
     "runwayCoverage": null
    },
    "debtFairValue": {
@@ -5813,41 +5804,41 @@
    "name": "EOG RESOURCES INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0000821189-26-000149",
+   "filed": "2026-11-05",
+   "accession": "0000821189-26-000227",
    "leverage": {
-    "ebitda": 13752000000,
-    "ebit": 8905000000,
-    "debtTotal": 7926000000,
-    "netDebt": 3019000000,
-    "bookEquity": 31864000000,
-    "debtToEbitda": 0.5763525305410122,
-    "netDebtToEbitda": 0.21953170447934847,
-    "ffo": 11723000000,
-    "ffoToDebt": 1.4790562705021448,
-    "interestExpense": 270000000,
-    "interestCoverage": 32.98148148148148,
+    "ebitda": 15625000000,
+    "ebit": 10655000000,
+    "debtTotal": 7922000000,
+    "netDebt": 2175000000,
+    "bookEquity": 33101000000,
+    "debtToEbitda": 0.507008,
+    "netDebtToEbitda": 0.1392,
+    "ffo": 13156000000,
+    "ffoToDebt": 1.6606917445089624,
+    "interestExpense": 266000000,
+    "interestCoverage": 40.056390977443606,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 13752000000,
-      "capex": 580000000,
-      "cashTaxes": 1912000000,
-      "cashInterest": 217000000,
+      "ebitda": 15625000000,
+      "capex": 530000000,
+      "cashTaxes": 2342000000,
+      "cashInterest": 270000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 12778000000,
-    "fcfToDebt": 1.6121625031541762,
+    "fcf": 13530000000,
+    "fcfToDebt": 1.707902044938147,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.5763525305410122,
+     "value": 0.507008,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -5856,7 +5847,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.21953170447934847,
+     "value": 0.1392,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -5865,7 +5856,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 1.4790562705021448,
+     "value": 1.6606917445089624,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -5898,8 +5889,8 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 0.9236474694589878,
-    "ebitdaDeclinePctToNext": 0.6157649796393252,
+    "turnsToNext": 0.992992,
+    "ebitdaDeclinePctToNext": 0.6619946666666666,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -5916,20 +5907,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 4907000000,
+    "cash": 5747000000,
     "revolverCapacity": null,
-    "ltmFcf": 12778000000,
+    "ltmFcf": 13530000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 515000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 7899000000,
+    "carryingValue": 7894000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.03405436085009775,
+    "value": 0.03356890459363958,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -5937,12 +5928,12 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "next-twelve-month debt maturities not tagged, though other buckets of the ladder are; liquidity runway is not computed without it",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "EQIX": {
@@ -6054,41 +6045,41 @@
    "name": "FREEPORT-MCMORAN INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0000831259-26-000036",
+   "filed": "2026-11-06",
+   "accession": "0000831259-26-000051",
    "leverage": {
-    "ebitda": 9070000000,
-    "ebit": 6923000000,
-    "debtTotal": 9386000000,
-    "netDebt": 5306000000,
-    "bookEquity": 32222000000,
-    "debtToEbitda": 1.0348401323043,
-    "netDebtToEbitda": 0.5850055126791621,
+    "ebitda": 9346000000,
+    "ebit": 7304000000,
+    "debtTotal": 9398000000,
+    "netDebt": 5063000000,
+    "bookEquity": 33613000000,
+    "debtToEbitda": 1.005563877594693,
+    "netDebtToEbitda": 0.5417290819601969,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 426000000,
-    "interestCoverage": 16.251173708920188,
+    "interestExpense": 405000000,
+    "interestCoverage": 18.034567901234567,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9070000000,
+      "ebitda": 9346000000,
       "capex": null,
-      "cashTaxes": 2068000000,
+      "cashTaxes": 2009000000,
       "cashInterest": null,
       "mandatoryAmortization": 500000000
      }
     },
-    "fcf": 5900000000,
-    "fcfToDebt": 0.6285957809503516,
+    "fcf": 6217000000,
+    "fcfToDebt": 0.6615237284528623,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 1.0348401323043,
+     "value": 1.005563877594693,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -6097,7 +6088,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.5850055126791621,
+     "value": 0.5417290819601969,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -6131,8 +6122,8 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 0.46515986769570006,
-    "ebitdaDeclinePctToNext": 0.3101065784638,
+    "turnsToNext": 0.4944361224053071,
+    "ebitdaDeclinePctToNext": 0.32962408160353807,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -6149,30 +6140,30 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 4080000000,
+    "cash": 4335000000,
     "revolverCapacity": null,
-    "ltmFcf": 5900000000,
+    "ltmFcf": 6217000000,
     "nextTwelveMonthMaturities": 500000000,
     "leasePaymentsDue": 151000000,
-    "runwayCoverage": 15.33026113671275
+    "runwayCoverage": 16.20890937019969
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 8166000000,
+    "carryingValue": 7718000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.045319148936170214,
+    "value": 0.04312180579216354,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
    "notes": [
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "FTNT": {
@@ -6559,35 +6550,35 @@
    "name": "GOLDMAN SACHS GROUP INC",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-03",
-   "accession": "0000886982-26-000297",
+   "filed": "2026-11-02",
+   "accession": "0000886982-26-000532",
    "leverage": {
-    "ebitda": 96682000000,
-    "ebit": 94620000000,
+    "ebitda": 98217000000,
+    "ebit": 96149000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 122742000000,
+    "bookEquity": 124929000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 23035000000,
+    "ffo": 24237000000,
     "ffoToDebt": null,
-    "interestExpense": 68324000000,
-    "interestCoverage": 1.3848720800889878,
+    "interestExpense": 68242000000,
+    "interestCoverage": 1.4089417074528883,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 96682000000,
-      "capex": 2156000000,
-      "cashTaxes": 5323000000,
-      "cashInterest": 67014000000,
+      "ebitda": 98217000000,
+      "capex": 2123000000,
+      "cashTaxes": 5738000000,
+      "cashInterest": 68090000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": -41515000000,
+    "fcf": -39981000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -6615,20 +6606,20 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 187266000000,
+    "cash": 176767000000,
     "revolverCapacity": null,
-    "ltmFcf": -41515000000,
+    "ltmFcf": -39981000000,
     "nextTwelveMonthMaturities": null,
-    "leasePaymentsDue": 372000000,
+    "leasePaymentsDue": 360000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 144703000000,
+    "fairValue": 143897000000,
     "carryingValue": null,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.0562,
+    "value": 0.0602,
     "source": "tagged",
     "tag": "DebtWeightedAverageInterestRate"
    },
@@ -7392,43 +7383,43 @@
    "name": "IREN Ltd",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
-   "fiscalYear": 2025,
+   "periodEnd": "2026-09-30",
+   "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
-   "form": "10-K",
-   "filed": "2026-08-27",
-   "accession": "0001878848-26-000052",
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "accession": "0001878848-26-000066",
    "leverage": {
-    "ebitda": -628985000,
-    "ebit": -1046714000,
-    "debtTotal": 7592944000,
-    "netDebt": 1697353000,
-    "bookEquity": 4185613000,
+    "ebitda": -675985000,
+    "ebit": -1156714000,
+    "debtTotal": 9897000000,
+    "netDebt": 6375000000,
+    "bookEquity": 5116000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": -284892000,
-    "ffoToDebt": -0.03752062441129554,
-    "interestExpense": 59251000,
-    "interestCoverage": -17.665760915427587,
+    "ffo": -869892000,
+    "ffoToDebt": -0.08789451348893604,
+    "interestExpense": 123251000,
+    "interestCoverage": -9.38502730200972,
     "fixedChargeCoverage": {
-     "value": -16.45869336957559,
+     "value": -4.7813865145526,
      "inputs": {
-      "ebitda": -628985000,
-      "capex": 2998006000,
-      "cashTaxes": -6062000,
-      "cashInterest": 42639000,
-      "mandatoryAmortization": 177362000
+      "ebitda": -675985000,
+      "capex": 4949006000,
+      "cashTaxes": -195062000,
+      "cashInterest": 76639000,
+      "mandatoryAmortization": 1059000000
      }
     },
-    "fcf": -897588000,
-    "fcfToDebt": -0.11821343605326208,
+    "fcf": -2461588000,
+    "fcfToDebt": -0.24872062241083157,
     "leverageNotComputableReason": "EBITDA is zero or negative this period, so leverage through EBITDA is not meaningful and is not computed"
    },
    "spBand": {
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffoToDebt": {
-     "value": -0.03752062441129554,
+     "value": -0.08789451348893604,
      "band": {
       "key": "highlyLeveraged",
       "label": "Highly leveraged",
@@ -7450,39 +7441,39 @@
    },
    "covenantHeadroom": null,
    "maturityLadder": {
-    "remainderOfFiscalYear": null,
-    "nextTwelveMonths": 177362000,
-    "yearTwo": 269927000,
-    "yearThree": 194181000,
-    "yearFour": 573467000,
-    "yearFive": 127922000,
-    "afterYearFive": 6362790000,
+    "remainderOfFiscalYear": 723000000,
+    "nextTwelveMonths": 1059000000,
+    "yearTwo": 821000000,
+    "yearThree": 733000000,
+    "yearFour": 274000000,
+    "yearFive": null,
+    "afterYearFive": null,
     "tagged": true,
-    "asOf": "2026-06-30"
+    "asOf": "2026-09-30"
    },
    "liquidity": {
-    "cash": 5895591000,
+    "cash": 3522000000,
     "revolverCapacity": null,
-    "ltmFcf": -897588000,
-    "nextTwelveMonthMaturities": 177362000,
+    "ltmFcf": -2461588000,
+    "nextTwelveMonthMaturities": 1059000000,
     "leasePaymentsDue": null,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 7167336000,
-    "carryingValue": 7423574000,
-    "markPct": 0.9654832025652335
+    "fairValue": null,
+    "carryingValue": 8947000000,
+    "markPct": null
    },
    "costOfDebt": {
-    "value": null,
-    "source": null,
+    "value": 0.01409388221841052,
+    "source": "fallback: interest expense over average debt",
     "tag": null
    },
    "notes": [
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "EBITDA is zero or negative this period; leverage through EBITDA (debt/EBITDA, net debt/EBITDA) is not meaningful and is not computed",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
-    "cost of debt: not disclosed — no tagged rate, and no prior period with both debt legs tagged to average against for the fallback",
+    "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "the income-tax line was a benefit (negative) this period, which flows through the fixed-charge-coverage proxy as a reduction in the charge, not a tax paid",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
@@ -7638,35 +7629,35 @@
    "name": "JPMORGAN CHASE & CO",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0001628280-26-054343",
+   "filed": "2026-11-03",
+   "accession": "0001628280-26-069523",
    "leverage": {
-    "ebitda": 192998000000,
-    "ebit": 183736000000,
+    "ebitda": 198093000000,
+    "ebit": 188197000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 374598000000,
+    "bookEquity": 372368000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 74329000000,
+    "ffo": 75875000000,
     "ffoToDebt": null,
-    "interestExpense": 99838000000,
-    "interestCoverage": 1.8403413529918469,
+    "interestExpense": 102908000000,
+    "interestCoverage": 1.828788821082909,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 192998000000,
+      "ebitda": 198093000000,
       "capex": null,
-      "cashTaxes": 18831000000,
-      "cashInterest": 96934000000,
+      "cashTaxes": 19310000000,
+      "cashInterest": 95950000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": -162534000000,
+    "fcf": -84159000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -7696,7 +7687,7 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": -162534000000,
+    "ltmFcf": -84159000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 1767000000,
     "runwayCoverage": null
@@ -7720,7 +7711,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "KBLB": {
@@ -8712,35 +8703,35 @@
    "name": "MCDONALDS CORP",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-07",
-   "accession": "0000063908-26-000073",
+   "filed": "2026-11-06",
+   "accession": "0000063908-26-000083",
    "leverage": {
-    "ebitda": 13270000000,
-    "ebit": 12804000000,
+    "ebitda": 13505000000,
+    "ebit": 13042000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": -1023000000,
+    "bookEquity": -343000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 9253000000,
+    "ffo": 9458000000,
     "ffoToDebt": null,
-    "interestExpense": 1625000000,
-    "interestCoverage": 7.879384615384615,
+    "interestExpense": 1627000000,
+    "interestCoverage": 8.0159803318992,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 13270000000,
-      "capex": 3583000000,
-      "cashTaxes": 2398000000,
+      "ebitda": 13505000000,
+      "capex": 3456000000,
+      "cashTaxes": 2429000000,
       "cashInterest": null,
       "mandatoryAmortization": 0
      }
     },
-    "fcf": 7761000000,
+    "fcf": 7491000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "only one of short-term and long-term debt is tagged this period, so the total is not trustworthy and leverage through EBITDA is not computed"
    },
@@ -8768,17 +8759,17 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 822000000,
+    "cash": 1193000000,
     "revolverCapacity": null,
-    "ltmFcf": 7761000000,
+    "ltmFcf": 7491000000,
     "nextTwelveMonthMaturities": 0,
     "leasePaymentsDue": 1200000000,
-    "runwayCoverage": 7.1525
+    "runwayCoverage": 7.236666666666666
    },
    "debtFairValue": {
-    "fairValue": 38300000000,
-    "carryingValue": 39863000000,
-    "markPct": 0.960790708175501
+    "fairValue": 36500000000,
+    "carryingValue": 39820000000,
+    "markPct": 0.9166248116524359
    },
    "costOfDebt": {
     "value": null,
@@ -8790,11 +8781,11 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — total interest-bearing debt is not reliably tagged this period, so the interest-over-average-debt fallback has no denominator",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "MCHP": {
@@ -8806,41 +8797,41 @@
    "name": "MICROCHIP TECHNOLOGY INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0000827054-26-000038",
+   "filed": "2026-11-05",
+   "accession": "0000827054-26-000062",
    "leverage": {
-    "ebitda": 1469700000,
-    "ebit": 794800000,
-    "debtTotal": 5361300000,
-    "netDebt": 5089000000,
-    "bookEquity": 6451000000,
-    "debtToEbitda": 3.647887323943662,
-    "netDebtToEbitda": 3.462611417296047,
-    "ffo": 1153300000,
-    "ffoToDebt": 0.2151157368548673,
-    "interestExpense": 212700000,
-    "interestCoverage": 3.7367183826986365,
+    "ebitda": 1828300000,
+    "ebit": 1170400000,
+    "debtTotal": 5517200000,
+    "netDebt": 5060200000,
+    "bookEquity": 6640800000,
+    "debtToEbitda": 3.01766668489854,
+    "netDebtToEbitda": 2.7677077066127005,
+    "ffo": 1496000000,
+    "ffoToDebt": 0.2711520336402523,
+    "interestExpense": 203700000,
+    "interestCoverage": 5.745704467353952,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 1469700000,
-      "capex": 87100000,
-      "cashTaxes": 100800000,
+      "ebitda": 1828300000,
+      "capex": 73700000,
+      "cashTaxes": 126800000,
       "cashInterest": null,
       "mandatoryAmortization": 1000000000
      }
     },
-    "fcf": 1110900000,
-    "fcfToDebt": 0.2072072072072072,
+    "fcf": 1455400000,
+    "fcfToDebt": 0.2637932284492134,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 3.647887323943662,
+     "value": 3.01766668489854,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -8849,16 +8840,16 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 3.462611417296047,
+     "value": 2.7677077066127005,
      "band": {
-      "key": "significant",
-      "label": "Significant",
-      "min": 3,
-      "max": 4
+      "key": "intermediate",
+      "label": "Intermediate",
+      "min": 2,
+      "max": 3
      }
     },
     "ffoToDebt": {
-     "value": 0.2151157368548673,
+     "value": 0.2711520336402523,
      "band": {
       "key": "significant",
       "label": "Significant",
@@ -8891,14 +8882,14 @@
      "min": 4,
      "max": 5
     },
-    "turnsToNext": 0.352112676056338,
-    "ebitdaDeclinePctToNext": 0.0880281690140845,
+    "turnsToNext": 0.9823333151014602,
+    "ebitdaDeclinePctToNext": 0.24558332877536504,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
    },
    "maturityLadder": {
-    "remainderOfFiscalYear": 248900000,
+    "remainderOfFiscalYear": 401900000,
     "nextTwelveMonths": 1000000000,
     "yearTwo": 1000000000,
     "yearThree": 1900000000,
@@ -8906,23 +8897,23 @@
     "yearFive": null,
     "afterYearFive": null,
     "tagged": true,
-    "asOf": "2026-06-30"
+    "asOf": "2026-09-30"
    },
    "liquidity": {
-    "cash": 272300000,
+    "cash": 457000000,
     "revolverCapacity": null,
-    "ltmFcf": 1110900000,
+    "ltmFcf": 1455400000,
     "nextTwelveMonthMaturities": 1000000000,
     "leasePaymentsDue": 44400000,
-    "runwayCoverage": 1.324396782841823
+    "runwayCoverage": 1.8310991957104559
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 5361300000,
+    "carryingValue": 5517200000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.03917956841688387,
+    "value": 0.03745001608677667,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -8933,7 +8924,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2026-03-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2026-03-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "MET": {
@@ -8945,35 +8936,35 @@
    "name": "METLIFE INC",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0001099219-26-000050",
+   "filed": "2026-11-06",
+   "accession": "0001099219-26-000062",
    "leverage": {
-    "ebitda": 6693000000,
-    "ebit": 6564000000,
+    "ebitda": 6870000000,
+    "ebit": 6740000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 27741000000,
+    "bookEquity": 22519000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 3755000000,
+    "ffo": 5257000000,
     "ffoToDebt": null,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 6693000000,
+      "ebitda": 6870000000,
       "capex": null,
-      "cashTaxes": 1210000000,
-      "cashInterest": 1065000000,
+      "cashTaxes": 1490000000,
+      "cashInterest": 1113000000,
       "mandatoryAmortization": 172000000
      }
     },
-    "fcf": 15558000000,
+    "fcf": 13991000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -9001,12 +8992,12 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 19301000000,
+    "cash": 19786000000,
     "revolverCapacity": null,
-    "ltmFcf": 15558000000,
+    "ltmFcf": 13991000000,
     "nextTwelveMonthMaturities": 172000000,
     "leasePaymentsDue": 218000000,
-    "runwayCoverage": 89.38205128205128
+    "runwayCoverage": 86.6076923076923
    },
    "debtFairValue": {
     "fairValue": null,
@@ -9023,10 +9014,10 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "META": {
@@ -9316,50 +9307,50 @@
    "name": "Marathon Petroleum Corp",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0001510295-26-000061",
+   "filed": "2026-11-03",
+   "accession": "0001510295-26-000071",
    "leverage": {
-    "ebitda": 17449000000,
-    "ebit": 14133000000,
-    "debtTotal": 32816000000,
-    "netDebt": 25048000000,
-    "bookEquity": 25720000000,
-    "debtToEbitda": 1.8806808413089575,
-    "netDebtToEbitda": 1.4354977362599577,
-    "ffo": 11870000000,
-    "ffoToDebt": 0.36171379814724525,
-    "interestExpense": 1631000000,
-    "interestCoverage": 8.665236051502147,
+    "ebitda": 25181000000,
+    "ebit": 21870000000,
+    "debtTotal": 33022000000,
+    "netDebt": 19413000000,
+    "bookEquity": 29852000000,
+    "debtToEbitda": 1.3113855684841746,
+    "netDebtToEbitda": 0.7709384059409873,
+    "ffo": 17942000000,
+    "ffoToDebt": 0.5433347465326146,
+    "interestExpense": 1695000000,
+    "interestCoverage": 12.902654867256636,
     "fixedChargeCoverage": {
-     "value": 2.9641971908565132,
+     "value": 4.412630452234413,
      "inputs": {
-      "ebitda": 17449000000,
-      "capex": 4227000000,
-      "cashTaxes": 2459000000,
-      "cashInterest": 1368000000,
+      "ebitda": 25181000000,
+      "capex": 4407000000,
+      "cashTaxes": 4284000000,
+      "cashInterest": 1474000000,
       "mandatoryAmortization": 2263000000
      }
     },
-    "fcf": 12899000000,
-    "fcfToDebt": 0.39307045343734764,
+    "fcf": 20842000000,
+    "fcfToDebt": 0.6311549875840349,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 1.8806808413089575,
+     "value": 1.3113855684841746,
      "band": {
-      "key": "modest",
-      "label": "Modest",
-      "min": 1.5,
-      "max": 2
+      "key": "minimal",
+      "label": "Minimal",
+      "min": 0,
+      "max": 1.5
      }
     },
     "netDebtToEbitda": {
-     "value": 1.4354977362599577,
+     "value": 0.7709384059409873,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -9368,41 +9359,41 @@
      }
     },
     "ffoToDebt": {
-     "value": 0.36171379814724525,
+     "value": 0.5433347465326146,
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 0.3,
-      "max": 0.45
+      "key": "modest",
+      "label": "Modest",
+      "min": 0.45,
+      "max": 0.6
      }
     },
     "worse": {
      "basis": "ffoToDebt",
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 0.3,
-      "max": 0.45
+      "key": "modest",
+      "label": "Modest",
+      "min": 0.45,
+      "max": 0.6
      },
      "agree": false,
-     "note": "debt/EBITDA places the company Modest while FFO/debt places it Intermediate; this page's convention is that the worse (Intermediate) governs"
+     "note": "debt/EBITDA places the company Minimal while FFO/debt places it Modest; this page's convention is that the worse (Modest) governs"
     }
    },
    "covenantHeadroom": {
     "currentBand": {
+     "key": "minimal",
+     "label": "Minimal",
+     "min": 0,
+     "max": 1.5
+    },
+    "nextBand": {
      "key": "modest",
      "label": "Modest",
      "min": 1.5,
      "max": 2
     },
-    "nextBand": {
-     "key": "intermediate",
-     "label": "Intermediate",
-     "min": 2,
-     "max": 3
-    },
-    "turnsToNext": 0.11931915869104248,
-    "ebitdaDeclinePctToNext": 0.05965957934552124,
+    "turnsToNext": 0.18861443151582535,
+    "ebitdaDeclinePctToNext": 0.12574295434388358,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -9419,20 +9410,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 7768000000,
+    "cash": 12805000000,
     "revolverCapacity": null,
-    "ltmFcf": 12899000000,
+    "ltmFcf": 20842000000,
     "nextTwelveMonthMaturities": 2263000000,
     "leasePaymentsDue": 544000000,
-    "runwayCoverage": 7.362664766654792
+    "runwayCoverage": 11.986818667616673
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 30696000000,
+    "carryingValue": 32894000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.04969455066193385,
+    "value": 0.051490020960539507,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -9440,10 +9431,10 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "MRK": {
@@ -9455,50 +9446,50 @@
    "name": "Merck & Co., Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-07",
-   "accession": "0000310158-26-000212",
+   "filed": "2026-11-04",
+   "accession": "0000310158-26-000248",
    "leverage": {
-    "ebitda": 10896000000,
-    "ebit": 7691000000,
-    "debtTotal": 53906000000,
-    "netDebt": 46765000000,
-    "bookEquity": 41984000000,
-    "debtToEbitda": 4.947320117474303,
-    "netDebtToEbitda": 4.291941997063143,
-    "ffo": 6378000000,
-    "ffoToDebt": 0.11831707045597893,
-    "interestExpense": 1743000000,
-    "interestCoverage": 4.412507171543316,
+    "ebitda": 10123000000,
+    "ebit": 6724000000,
+    "debtTotal": 53777000000,
+    "netDebt": 44127000000,
+    "bookEquity": 44946000000,
+    "debtToEbitda": 5.312357996641312,
+    "netDebtToEbitda": 4.359083275708782,
+    "ffo": 5852000000,
+    "ffoToDebt": 0.10881975565762314,
+    "interestExpense": 1962000000,
+    "interestCoverage": 3.4271151885830786,
     "fixedChargeCoverage": {
-     "value": 0.9845794392523365,
+     "value": null,
      "inputs": {
-      "ebitda": 10896000000,
-      "capex": 3904000000,
-      "cashTaxes": 2778000000,
-      "cashInterest": 1680000000,
+      "ebitda": 10123000000,
+      "capex": 3957000000,
+      "cashTaxes": 2312000000,
+      "cashInterest": null,
       "mandatoryAmortization": 2600000000
      }
     },
-    "fcf": 16063000000,
-    "fcfToDebt": 0.2979816717990576,
+    "fcf": 14746000000,
+    "fcfToDebt": 0.27420644513453707,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 4.947320117474303,
+     "value": 5.312357996641312,
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 4,
-      "max": 5
+      "key": "highlyLeveraged",
+      "label": "Highly leveraged",
+      "min": 5,
+      "max": null
      }
     },
     "netDebtToEbitda": {
-     "value": 4.291941997063143,
+     "value": 4.359083275708782,
      "band": {
       "key": "aggressive",
       "label": "Aggressive",
@@ -9507,7 +9498,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 0.11831707045597893,
+     "value": 0.10881975565762314,
      "band": {
       "key": "highlyLeveraged",
       "label": "Highly leveraged",
@@ -9516,35 +9507,30 @@
      }
     },
     "worse": {
-     "basis": "ffoToDebt",
+     "basis": "debtToEbitda",
      "band": {
       "key": "highlyLeveraged",
       "label": "Highly leveraged",
-      "min": null,
-      "max": 0.12
+      "min": 5,
+      "max": null
      },
-     "agree": false,
-     "note": "debt/EBITDA places the company Aggressive while FFO/debt places it Highly leveraged; this page's convention is that the worse (Highly leveraged) governs"
+     "agree": true,
+     "note": null
     }
    },
    "covenantHeadroom": {
     "currentBand": {
-     "key": "aggressive",
-     "label": "Aggressive",
-     "min": 4,
-     "max": 5
-    },
-    "nextBand": {
      "key": "highlyLeveraged",
      "label": "Highly leveraged",
      "min": 5,
      "max": null
     },
-    "turnsToNext": 0.05267988252569733,
-    "ebitdaDeclinePctToNext": 0.010535976505139466,
+    "nextBand": null,
+    "turnsToNext": null,
+    "ebitdaDeclinePctToNext": null,
     "guidanceLine": 6,
-    "turnsToGuidanceLine": 1.0526798825256973,
-    "ebitdaDeclinePctToGuidanceLine": 0.17544664708761623
+    "turnsToGuidanceLine": 0.6876420033586879,
+    "ebitdaDeclinePctToGuidanceLine": 0.1146070005597813
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
@@ -9558,20 +9544,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 6849000000,
+    "cash": 9550000000,
     "revolverCapacity": null,
-    "ltmFcf": 16063000000,
+    "ltmFcf": 14746000000,
     "nextTwelveMonthMaturities": 2600000000,
     "leasePaymentsDue": 335000000,
-    "runwayCoverage": 7.806473594548552
+    "runwayCoverage": 8.278023850085178
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 51081000000,
+    "carryingValue": 49689000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.03383710433592499,
+    "value": 0.036440292339552205,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -9579,10 +9565,11 @@
     "operating income not tagged; EBITDA this period is pretax income plus interest expense plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
+    "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "MRSH": {
@@ -9694,35 +9681,35 @@
    "name": "MORGAN STANLEY",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0000895421-26-000212",
+   "filed": "2026-11-05",
+   "accession": "0000895421-26-000293",
    "leverage": {
-    "ebitda": 41378000000,
-    "ebit": 36976000000,
+    "ebitda": 42356000000,
+    "ebit": 38185000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 117440000000,
+    "bookEquity": 118320000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 24557000000,
+    "ffo": 24625000000,
     "ffoToDebt": null,
-    "interestExpense": 10829000000,
-    "interestCoverage": 3.4145350447871454,
+    "interestExpense": 11588000000,
+    "interestCoverage": 3.2952191922678633,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 41378000000,
+      "ebitda": 42356000000,
       "capex": null,
-      "cashTaxes": 5777000000,
-      "cashInterest": 49138000000,
+      "cashTaxes": 5913000000,
+      "cashInterest": 52484000000,
       "mandatoryAmortization": 26235000000
      }
     },
-    "fcf": -15587000000,
+    "fcf": -58279000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -9750,16 +9737,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 160135000000,
+    "cash": 138669000000,
     "revolverCapacity": null,
-    "ltmFcf": -15587000000,
+    "ltmFcf": -58279000000,
     "nextTwelveMonthMaturities": 26235000000,
     "leasePaymentsDue": 819000000,
-    "runwayCoverage": 5.342943742145339
+    "runwayCoverage": 2.9714644784505064
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 383156000000,
+    "carryingValue": 378090000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -9772,10 +9759,10 @@
     "operating income not tagged; EBITDA this period is pretax income plus interest expense plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "MSFT": {
@@ -11149,35 +11136,35 @@
    "name": "O REILLY AUTOMOTIVE INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-07",
-   "accession": "0000898173-26-000045",
+   "filed": "2026-11-06",
+   "accession": "0000898173-26-000053",
    "leverage": {
-    "ebitda": 4169744000,
-    "ebit": 3632030000,
+    "ebitda": 4302848000,
+    "ebit": 3754254000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": -1835725000,
+    "bookEquity": -2092608000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 3188088000,
+    "ffo": 3258693000,
     "ffoToDebt": null,
-    "interestExpense": 252779000,
-    "interestCoverage": 14.368400856083772,
+    "interestExpense": 275063000,
+    "interestCoverage": 13.648705932822663,
     "fixedChargeCoverage": {
-     "value": 1.0518291800094408,
+     "value": 1.0871355969493521,
      "inputs": {
-      "ebitda": 4169744000,
-      "capex": 1133180000,
-      "cashTaxes": 748155000,
-      "cashInterest": 235647000,
+      "ebitda": 4302848000,
+      "capex": 1129305000,
+      "cashTaxes": 786914000,
+      "cashInterest": 255337000,
       "mandatoryAmortization": 1940000000
      }
     },
-    "fcf": 2156259000,
+    "fcf": 2102342000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "only one of short-term and long-term debt is tagged this period, so the total is not trustworthy and leverage through EBITDA is not computed"
    },
@@ -11205,16 +11192,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 262181000,
+    "cash": 194445000,
     "revolverCapacity": null,
-    "ltmFcf": 2156259000,
+    "ltmFcf": 2102342000,
     "nextTwelveMonthMaturities": 1940000000,
     "leasePaymentsDue": 446812000,
-    "runwayCoverage": 1.013251148393757
+    "runwayCoverage": 0.9622823247076016
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 7014543000,
+    "carryingValue": 7711498000,
     "markPct": null
    },
    "costOfDebt": {
@@ -11227,10 +11214,10 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not disclosed — total interest-bearing debt is not reliably tagged this period, so the interest-over-average-debt fallback has no denominator",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "PANW": {
@@ -11475,41 +11462,41 @@
    "name": "PFIZER INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-28",
+   "periodEnd": "2026-09-27",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0000078003-26-000095",
+   "filed": "2026-11-03",
+   "accession": "0000078003-26-000127",
    "leverage": {
-    "ebitda": 13490000000,
-    "ebit": 6906000000,
-    "debtTotal": 63100000000,
-    "netDebt": 54843000000,
-    "bookEquity": 85492000000,
-    "debtToEbitda": 4.677538917716827,
-    "netDebtToEbitda": 4.065455893254263,
-    "ffo": 10917000000,
-    "ffoToDebt": 0.17301109350237717,
-    "interestExpense": 2698000000,
-    "interestCoverage": 2.559673832468495,
+    "ebitda": 13466000000,
+    "ebit": 6967000000,
+    "debtTotal": 62601000000,
+    "netDebt": 51659000000,
+    "bookEquity": 89301000000,
+    "debtToEbitda": 4.648819248477648,
+    "netDebtToEbitda": 3.836254270013367,
+    "ffo": 10533000000,
+    "ffoToDebt": 0.16825609814539705,
+    "interestExpense": 2708000000,
+    "interestCoverage": 2.5727474150664698,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 13490000000,
-      "capex": 2416000000,
-      "cashTaxes": -164000000,
-      "cashInterest": 2797000000,
+      "ebitda": 13466000000,
+      "capex": 2387000000,
+      "cashTaxes": 186000000,
+      "cashInterest": 2805000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 10985000000,
-    "fcfToDebt": 0.17408874801901744,
+    "fcf": 11786000000,
+    "fcfToDebt": 0.1882717528473986,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 4.677538917716827,
+     "value": 4.648819248477648,
      "band": {
       "key": "aggressive",
       "label": "Aggressive",
@@ -11518,16 +11505,16 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 4.065455893254263,
+     "value": 3.836254270013367,
      "band": {
-      "key": "aggressive",
-      "label": "Aggressive",
-      "min": 4,
-      "max": 5
+      "key": "significant",
+      "label": "Significant",
+      "min": 3,
+      "max": 4
      }
     },
     "ffoToDebt": {
-     "value": 0.17301109350237717,
+     "value": 0.16825609814539705,
      "band": {
       "key": "aggressive",
       "label": "Aggressive",
@@ -11560,11 +11547,11 @@
      "min": 5,
      "max": null
     },
-    "turnsToNext": 0.32246108228317283,
-    "ebitdaDeclinePctToNext": 0.06449221645663457,
+    "turnsToNext": 0.3511807515223522,
+    "ebitdaDeclinePctToNext": 0.07023615030447043,
     "guidanceLine": 6,
-    "turnsToGuidanceLine": 1.3224610822831728,
-    "ebitdaDeclinePctToGuidanceLine": 0.22041018038052881
+    "turnsToGuidanceLine": 1.3511807515223522,
+    "ebitdaDeclinePctToGuidanceLine": 0.22519679192039202
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
@@ -11578,20 +11565,20 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 976000000,
+    "cash": 1824000000,
     "revolverCapacity": null,
-    "ltmFcf": 10985000000,
+    "ltmFcf": 11786000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": null,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 60495000000,
+    "carryingValue": 59997000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.04231294010633126,
+    "value": 0.04308637162791068,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -11601,7 +11588,6 @@
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
     "no maturity schedule tagged",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
-    "the income-tax line was a benefit (negative) this period, which flows through the fixed-charge-coverage proxy as a reduction in the charge, not a tax paid",
     "fixed-charge coverage not computed: next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "operating lease payments due not tagged; liquidity runway is not computed without it"
@@ -11757,35 +11743,35 @@
    "name": "PROGRESSIVE CORP/OH/",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-03",
-   "accession": "0000080661-26-000308",
+   "filed": "2026-11-02",
+   "accession": "0000080661-26-000379",
    "leverage": {
-    "ebitda": 15398000000,
-    "ebit": 15077000000,
+    "ebitda": 15344000000,
+    "ebit": 15007000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 34333000000,
+    "bookEquity": 34485000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 12016000000,
+    "ffo": 11959000000,
     "ffoToDebt": null,
-    "interestExpense": 297000000,
-    "interestCoverage": 50.764309764309765,
+    "interestExpense": 314000000,
+    "interestCoverage": 47.79299363057325,
     "fixedChargeCoverage": {
-     "value": 43.20652173913044,
+     "value": 37.81150159744409,
      "inputs": {
-      "ebitda": 15398000000,
-      "capex": 388000000,
-      "cashTaxes": 3085000000,
-      "cashInterest": 276000000,
+      "ebitda": 15344000000,
+      "capex": 438000000,
+      "cashTaxes": 3071000000,
+      "cashInterest": 313000000,
       "mandatoryAmortization": 0
      }
     },
-    "fcf": 15951000000,
+    "fcf": 15224000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -11815,13 +11801,13 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 15951000000,
+    "ltmFcf": 15224000000,
     "nextTwelveMonthMaturities": 0,
     "leasePaymentsDue": 90000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 7758000000,
+    "fairValue": 7345000000,
     "carryingValue": null,
     "markPct": null
    },
@@ -11835,11 +11821,11 @@
     "operating income not tagged; EBITDA this period is pretax income plus interest expense plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "PLD": {
@@ -11940,35 +11926,35 @@
    "name": "Palantir Technologies Inc.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-04",
-   "accession": "0001321655-26-000041",
+   "filed": "2026-11-03",
+   "accession": "0001321655-26-000048",
    "leverage": {
-    "ebitda": 2662630000,
-    "ebit": 2634652000,
+    "ebitda": 3355290000,
+    "ebit": 3326241000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 9884884000,
+    "bookEquity": 11345100000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": 3044670000,
+    "ffo": 3698154000,
     "ffoToDebt": null,
     "interestExpense": null,
     "interestCoverage": null,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 2662630000,
-      "capex": 42019000,
-      "cashTaxes": 41111000,
+      "ebitda": 3355290000,
+      "capex": 43241000,
+      "cashTaxes": 50918000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 3358272000,
+    "fcf": 4053956000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "total interest-bearing debt not tagged, so leverage through EBITDA is not computed"
    },
@@ -11996,9 +11982,9 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 2030047000,
+    "cash": 3619414000,
     "revolverCapacity": null,
-    "ltmFcf": 3358272000,
+    "ltmFcf": 4053956000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 62079000,
     "runwayCoverage": null
@@ -12022,7 +12008,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it; next-twelve-months debt maturities are not tagged",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "PM": {
@@ -12174,35 +12160,35 @@
    "name": "PNC FINANCIAL SERVICES GROUP, INC.",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001628280-26-053170",
+   "filed": "2026-11-03",
+   "accession": "0001628280-26-069377",
    "leverage": {
-    "ebitda": 25218000000,
-    "ebit": 24836000000,
+    "ebitda": 26137000000,
+    "ebit": 25729000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 64061000000,
+    "bookEquity": 62410000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 15447000000,
-    "interestCoverage": 1.607820288729203,
+    "interestExpense": 16005000000,
+    "interestCoverage": 1.6075601374570447,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 25218000000,
+      "ebitda": 26137000000,
       "capex": null,
-      "cashTaxes": 1707000000,
-      "cashInterest": 10781000000,
+      "cashTaxes": 1767000000,
+      "cashInterest": 10713000000,
       "mandatoryAmortization": 11714000000
      }
     },
-    "fcf": 7488000000,
+    "fcf": 7897000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -12232,14 +12218,14 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 7488000000,
+    "ltmFcf": 7897000000,
     "nextTwelveMonthMaturities": 11714000000,
     "leasePaymentsDue": 393000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 85723000000,
+    "carryingValue": 79757000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -12251,11 +12237,11 @@
     "total interest-bearing debt: only one of short-term and long-term debt is tagged this period, so the combined figure covers just that one leg and is not published as a total; net debt and every leverage ratio built on it are not computed",
     "operating income not tagged; EBITDA this period is pretax income plus interest expense plus D&A, stated as such — never an adjusted figure",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "PRU": {
@@ -12267,18 +12253,18 @@
    "name": "PRUDENTIAL FINANCIAL INC",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001137774-26-000176",
+   "filed": "2026-11-04",
+   "accession": "0001137774-26-000221",
    "leverage": {
     "ebitda": null,
     "ebit": null,
-    "debtTotal": 20618000000,
-    "netDebt": 5456000000,
-    "bookEquity": 31935000000,
+    "debtTotal": 20730000000,
+    "netDebt": 2038000000,
+    "bookEquity": 29930000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
@@ -12290,13 +12276,13 @@
      "inputs": {
       "ebitda": null,
       "capex": null,
-      "cashTaxes": 998000000,
+      "cashTaxes": 873000000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 10969000000,
-    "fcfToDebt": 0.5320108642933359,
+    "fcf": 10606000000,
+    "fcfToDebt": 0.511625663289918,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
    "spBand": {
@@ -12323,16 +12309,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 15162000000,
+    "cash": 18692000000,
     "revolverCapacity": null,
-    "ltmFcf": 10969000000,
+    "ltmFcf": 10606000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 92000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 19663000000,
+    "carryingValue": 19768000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -12343,11 +12329,11 @@
    "notes": [
     "EBITDA is not computable this period: operating income (or pretax income plus interest expense) and depreciation & amortization are not both tagged, even against the latest 10-K",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "next-twelve-month debt maturities not tagged, though other buckets of the ladder are; liquidity runway is not computed without it",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "PSX": {
@@ -12464,41 +12450,41 @@
    "name": "QUALCOMM INC/DE",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-28",
+   "periodEnd": "2026-09-27",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
-   "form": "10-Q",
-   "filed": "2026-07-29",
-   "accession": "0000804328-26-000086",
+   "form": "10-K",
+   "filed": "2026-11-04",
+   "accession": "0000804328-26-000128",
    "leverage": {
-    "ebitda": 11792000000,
-    "ebit": 10219000000,
-    "debtTotal": 14772000000,
-    "netDebt": 6468000000,
-    "bookEquity": 27658000000,
-    "debtToEbitda": 1.2527137042062415,
-    "netDebtToEbitda": 0.5485074626865671,
-    "ffo": 10832000000,
-    "ffoToDebt": 0.7332791768210127,
-    "interestExpense": 688000000,
-    "interestCoverage": 14.853197674418604,
+    "ebitda": 10288000000,
+    "ebit": 8658000000,
+    "debtTotal": 14613000000,
+    "netDebt": 6932000000,
+    "bookEquity": 30401000000,
+    "debtToEbitda": 1.4203926905132194,
+    "netDebtToEbitda": 0.6737947122861586,
+    "ffo": 15258000000,
+    "ffoToDebt": 1.0441387805378772,
+    "interestExpense": 689000000,
+    "interestCoverage": 12.566037735849056,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 11792000000,
-      "capex": 1985000000,
-      "cashTaxes": 1953000000,
+      "ebitda": 10288000000,
+      "capex": 2494000000,
+      "cashTaxes": -4214000000,
       "cashInterest": null,
-      "mandatoryAmortization": 0
+      "mandatoryAmortization": 2000000000
      }
     },
-    "fcf": 10416000000,
-    "fcfToDebt": 0.7051177904142973,
+    "fcf": 8651000000,
+    "fcfToDebt": 0.5920071169506603,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 1.2527137042062415,
+     "value": 1.4203926905132194,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -12507,7 +12493,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.5485074626865671,
+     "value": 0.6737947122861586,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -12516,7 +12502,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 0.7332791768210127,
+     "value": 1.0441387805378772,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -12549,38 +12535,38 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 0.2472862957937585,
-    "ebitdaDeclinePctToNext": 0.16485753052917232,
+    "turnsToNext": 0.07960730948678063,
+    "ebitdaDeclinePctToNext": 0.05307153965785375,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
-    "nextTwelveMonths": 0,
-    "yearTwo": 2000000000,
-    "yearThree": 962000000,
-    "yearFour": 0,
-    "yearFive": 1700000000,
+    "nextTwelveMonths": 2000000000,
+    "yearTwo": 962000000,
+    "yearThree": 0,
+    "yearFour": 1700000000,
+    "yearFive": 0,
     "afterYearFive": 10445000000,
     "tagged": true,
-    "asOf": "2025-09-28"
+    "asOf": "2026-09-27"
    },
    "liquidity": {
-    "cash": 4533000000,
+    "cash": 4636000000,
     "revolverCapacity": null,
-    "ltmFcf": 10416000000,
-    "nextTwelveMonthMaturities": 0,
-    "leasePaymentsDue": 142000000,
-    "runwayCoverage": 105.27464788732394
+    "ltmFcf": 8651000000,
+    "nextTwelveMonthMaturities": 2000000000,
+    "leasePaymentsDue": 162000000,
+    "runwayCoverage": 6.145698427382054
    },
    "debtFairValue": {
-    "fairValue": null,
-    "carryingValue": 12781000000,
-    "markPct": null
+    "fairValue": 13300000000,
+    "carryingValue": 12620000000,
+    "markPct": 1.0538827258320127
    },
    "costOfDebt": {
-    "value": 0.045802543106317824,
+    "value": 0.046894674153479664,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -12588,11 +12574,10 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-09-28); not retagged in the 2026-06-28 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
+    "the income-tax line was a benefit (negative) this period, which flows through the fixed-charge-coverage proxy as a reduction in the charge, not a tax paid",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is not tagged",
-    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-09-28); not retagged in the 2026-06-28 quarter"
+    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator"
    ]
   },
   "RTX": {
@@ -12882,36 +12867,36 @@
    "name": "SCHWAB CHARLES CORP",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-07",
-   "accession": "0000316709-26-000031",
+   "filed": "2026-11-06",
+   "accession": "0000316709-26-000038",
    "leverage": {
     "ebitda": null,
-    "ebit": 25781000000,
-    "debtTotal": 36614000000,
-    "netDebt": -3966000000,
-    "bookEquity": 50147000000,
+    "ebit": 26963000000,
+    "debtTotal": 38021000000,
+    "netDebt": 1364000000,
+    "bookEquity": 51446000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 12723000000,
-    "interestCoverage": 2.026330268018549,
+    "interestExpense": 13149000000,
+    "interestCoverage": 2.0505741881511903,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
       "ebitda": null,
-      "capex": 628000000,
-      "cashTaxes": 2962000000,
-      "cashInterest": 3901000000,
-      "mandatoryAmortization": 3493000000
+      "capex": 797000000,
+      "cashTaxes": 3170000000,
+      "cashInterest": 4124000000,
+      "mandatoryAmortization": 3501000000
      }
     },
-    "fcf": 10789000000,
-    "fcfToDebt": 0.29466870595946903,
+    "fcf": 11696000000,
+    "fcfToDebt": 0.3076194734488835,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
    "spBand": {
@@ -12927,27 +12912,27 @@
    },
    "covenantHeadroom": null,
    "maturityLadder": {
-    "remainderOfFiscalYear": 1010000000,
-    "nextTwelveMonths": 3493000000,
+    "remainderOfFiscalYear": 2000000,
+    "nextTwelveMonths": 3501000000,
     "yearTwo": 1999000000,
     "yearThree": 5268000000,
     "yearFour": 1579000000,
     "yearFive": null,
     "afterYearFive": null,
     "tagged": true,
-    "asOf": "2026-06-30"
+    "asOf": "2026-09-30"
    },
    "liquidity": {
-    "cash": 40580000000,
+    "cash": 36657000000,
     "revolverCapacity": null,
-    "ltmFcf": 10789000000,
-    "nextTwelveMonthMaturities": 3493000000,
+    "ltmFcf": 11696000000,
+    "nextTwelveMonthMaturities": 3501000000,
     "leasePaymentsDue": 224000000,
-    "runwayCoverage": 13.82001614205004
+    "runwayCoverage": 12.980671140939597
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 22669000000,
+    "carryingValue": 23808000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -12960,7 +12945,7 @@
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "SHW": {
@@ -13445,18 +13430,18 @@
    "name": "SIMON PROPERTY GROUP INC.",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-10",
-   "accession": "0001104659-26-093360",
+   "filed": "2026-11-06",
+   "accession": "0001104659-26-123591",
    "leverage": {
-    "ebitda": 4716267000,
-    "ebit": 3289844000,
+    "ebitda": 4707803000,
+    "ebit": 3281380000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 5574700000,
+    "bookEquity": 5139833000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
@@ -13466,7 +13451,7 @@
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 4716267000,
+      "ebitda": 4707803000,
       "capex": null,
       "cashTaxes": null,
       "cashInterest": null,
@@ -13501,16 +13486,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 1019091000,
+    "cash": 569941000,
     "revolverCapacity": null,
     "ltmFcf": null,
     "nextTwelveMonthMaturities": 5905606000,
-    "leasePaymentsDue": 52385000,
-    "runwayCoverage": 0.17104607912297953
+    "leasePaymentsDue": 52377000,
+    "runwayCoverage": 0.09566005811026987
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 28699607000,
+    "carryingValue": 28423903000,
     "markPct": null
    },
    "costOfDebt": {
@@ -13520,9 +13505,9 @@
    },
    "notes": [
     "total interest-bearing debt: only one of short-term and long-term debt is tagged this period, so the combined figure covers just that one leg and is not published as a total; net debt and every leverage ratio built on it are not computed",
-    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-31); not tagged in the 2026-06-30 trailing-twelve-month window",
+    "EBITDA's depreciation & amortization is from the latest 10-K (2025-12-31); not tagged in the 2026-09-30 trailing-twelve-month window",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator"
    ]
   },
@@ -14705,49 +14690,49 @@
    "name": "UNITEDHEALTH GROUP INC",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-10",
-   "accession": "0000731766-26-000197",
+   "filed": "2026-11-03",
+   "accession": "0000731766-26-000266",
    "leverage": {
-    "ebitda": 25961000000,
-    "ebit": 21676000000,
-    "debtTotal": 73328000000,
-    "netDebt": 41860000000,
-    "bookEquity": 104513000000,
-    "debtToEbitda": 2.8245445090712993,
-    "netDebtToEbitda": 1.6124186279419128,
-    "ffo": 18407000000,
-    "ffoToDebt": 0.25102280165830243,
-    "interestExpense": 3894000000,
-    "interestCoverage": 5.566512583461736,
+    "ebitda": 28183000000,
+    "ebit": 23924000000,
+    "debtTotal": 74331000000,
+    "netDebt": 45782000000,
+    "bookEquity": 104129000000,
+    "debtToEbitda": 2.637441010538268,
+    "netDebtToEbitda": 1.6244544583614235,
+    "ffo": 20143000000,
+    "ffoToDebt": 0.2709905692106927,
+    "interestExpense": 3854000000,
+    "interestCoverage": 6.207576543850545,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 25961000000,
-      "capex": 3400000000,
-      "cashTaxes": 2528000000,
+      "ebitda": 28183000000,
+      "capex": 3369000000,
+      "cashTaxes": 3066000000,
       "cashInterest": null,
       "mandatoryAmortization": 6082000000
      }
     },
-    "fcf": 23617000000,
-    "fcfToDebt": 0.32207342352171064,
+    "fcf": 22826000000,
+    "fcfToDebt": 0.307085872650711,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 2.8245445090712993,
+     "value": 2.637441010538268,
      "band": null
     },
     "netDebtToEbitda": {
-     "value": 1.6124186279419128,
+     "value": 1.6244544583614235,
      "band": null
     },
     "ffoToDebt": {
-     "value": 0.25102280165830243,
+     "value": 0.2709905692106927,
      "band": null
     },
     "worse": {
@@ -14770,16 +14755,16 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 28585000000,
+    "cash": 25845000000,
     "revolverCapacity": null,
-    "ltmFcf": 23617000000,
+    "ltmFcf": 22826000000,
     "nextTwelveMonthMaturities": 6082000000,
     "leasePaymentsDue": 1052000000,
-    "runwayCoverage": 7.31735351836277
+    "runwayCoverage": 6.8223997757218955
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 69501000000,
+    "carryingValue": 68714000000,
     "markPct": null
    },
    "costOfDebt": {
@@ -14791,11 +14776,11 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: not shown — Financials interest expense includes deposit or policy-reserve interest that the interest-over-average-debt fallback cannot separate from a corporate borrowing cost",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "UNP": {
@@ -14946,41 +14931,41 @@
    "name": "UNITED PARCEL SERVICE INC",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001628280-26-053249",
+   "filed": "2026-11-04",
+   "accession": "0001628280-26-070246",
    "leverage": {
-    "ebitda": 9668000000,
-    "ebit": 6576000000,
-    "debtTotal": 24484000000,
-    "netDebt": 19831000000,
-    "bookEquity": 15099000000,
-    "debtToEbitda": 2.5324782788580884,
-    "netDebtToEbitda": 2.0511998345055855,
-    "ffo": 7662000000,
-    "ffoToDebt": 0.3129390622447312,
-    "interestExpense": 1095000000,
-    "interestCoverage": 6.005479452054795,
+    "ebitda": 9647000000,
+    "ebit": 6516000000,
+    "debtTotal": 26078000000,
+    "netDebt": 19241000000,
+    "bookEquity": 15026000000,
+    "debtToEbitda": 2.703223800145123,
+    "netDebtToEbitda": 1.9945060640613663,
+    "ffo": 7553000000,
+    "ffoToDebt": 0.2896311066799601,
+    "interestExpense": 1093000000,
+    "interestCoverage": 5.961573650503202,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9668000000,
-      "capex": 3410000000,
-      "cashTaxes": 1294000000,
+      "ebitda": 9647000000,
+      "capex": 2937000000,
+      "cashTaxes": 1406000000,
       "cashInterest": null,
       "mandatoryAmortization": 500000000
      }
     },
-    "fcf": 5457000000,
-    "fcfToDebt": 0.222880248325437,
+    "fcf": 6351000000,
+    "fcfToDebt": 0.2435386149244574,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 2.5324782788580884,
+     "value": 2.703223800145123,
      "band": {
       "key": "intermediate",
       "label": "Intermediate",
@@ -14989,33 +14974,33 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 2.0511998345055855,
+     "value": 1.9945060640613663,
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 2,
-      "max": 3
+      "key": "modest",
+      "label": "Modest",
+      "min": 1.5,
+      "max": 2
      }
     },
     "ffoToDebt": {
-     "value": 0.3129390622447312,
+     "value": 0.2896311066799601,
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 0.3,
-      "max": 0.45
+      "key": "significant",
+      "label": "Significant",
+      "min": 0.2,
+      "max": 0.3
      }
     },
     "worse": {
-     "basis": "debtToEbitda",
+     "basis": "ffoToDebt",
      "band": {
-      "key": "intermediate",
-      "label": "Intermediate",
-      "min": 2,
-      "max": 3
+      "key": "significant",
+      "label": "Significant",
+      "min": 0.2,
+      "max": 0.3
      },
-     "agree": true,
-     "note": null
+     "agree": false,
+     "note": "debt/EBITDA places the company Intermediate while FFO/debt places it Significant; this page's convention is that the worse (Significant) governs"
     }
    },
    "covenantHeadroom": {
@@ -15031,8 +15016,8 @@
      "min": 3,
      "max": 4
     },
-    "turnsToNext": 0.4675217211419116,
-    "ebitdaDeclinePctToNext": 0.15584057371397053,
+    "turnsToNext": 0.296776199854877,
+    "ebitdaDeclinePctToNext": 0.09892539995162568,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -15049,20 +15034,20 @@
     "asOf": "2025-12-31"
    },
    "liquidity": {
-    "cash": 4653000000,
+    "cash": 6837000000,
     "revolverCapacity": null,
-    "ltmFcf": 5457000000,
+    "ltmFcf": 6351000000,
     "nextTwelveMonthMaturities": 500000000,
     "leasePaymentsDue": 907000000,
-    "runwayCoverage": 7.185501066098081
+    "runwayCoverage": 9.373134328358208
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 23850000000,
+    "carryingValue": 25121000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.044812768569674644,
+    "value": 0.043234049286025075,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -15070,11 +15055,11 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter",
+    "maturity ladder is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "fixed-charge coverage not computed: cash interest paid (InterestPaidNet/InterestPaid) is tagged in some periods, but the trailing-twelve-month sum used here is incomplete because at least one of the four quarters does not carry it",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "USB": {
@@ -15086,35 +15071,35 @@
    "name": "US BANCORP \\DE\\",
    "basis": "ltm",
    "sectorCaveat": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company",
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-06",
-   "accession": "0000036104-26-000044",
+   "filed": "2026-11-05",
+   "accession": "0000036104-26-000058",
    "leverage": {
     "ebitda": null,
-    "ebit": 27334000000,
+    "ebit": 27849000000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 67895000000,
+    "bookEquity": 66888000000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
     "ffo": null,
     "ffoToDebt": null,
-    "interestExpense": 17130000000,
-    "interestCoverage": 1.595680093403386,
+    "interestExpense": 17376000000,
+    "interestCoverage": 1.6027279005524862,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
       "ebitda": null,
       "capex": null,
-      "cashTaxes": 2012000000,
+      "cashTaxes": 2081000000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 12525000000,
+    "fcf": 12938000000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "Financials balance sheets are not comparable to S&P's corporate financial-risk matrix (deposits, policy reserves and rate-base or real-estate financing are not corporate leverage against an EBITDA stream); debt/EBITDA and FFO/debt band placement, covenant headroom and the leveraged-lending sub-ladder are not shown for this company"
    },
@@ -15144,13 +15129,13 @@
    "liquidity": {
     "cash": null,
     "revolverCapacity": null,
-    "ltmFcf": 12525000000,
+    "ltmFcf": 12938000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": 326000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 1904000000,
+    "fairValue": 2093000000,
     "carryingValue": null,
     "markPct": null
    },
@@ -15167,7 +15152,7 @@
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
     "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
     "cash and cash equivalents not tagged; liquidity runway is not computed",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-06-30 quarter"
+    "next-twelve-month operating lease payments due is from the latest 10-K (2025-12-31); not retagged in the 2026-09-30 quarter"
    ]
   },
   "V": {
@@ -15179,41 +15164,41 @@
    "name": "VISA INC.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-03-31",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
-   "form": "10-Q",
-   "filed": "2026-04-29",
-   "accession": "0001403161-26-000079",
+   "form": "10-K",
+   "filed": "2026-11-05",
+   "accession": "0001403161-26-000134",
    "leverage": {
-    "ebitda": 27588000000,
-    "ebit": 26296000000,
-    "debtTotal": 23976000000,
-    "netDebt": 11572000000,
-    "bookEquity": 35661000000,
-    "debtToEbitda": 0.8690735102218355,
-    "netDebtToEbitda": 0.4194577352472089,
-    "ffo": 23528000000,
-    "ffoToDebt": 0.9813146479813146,
-    "interestExpense": 621000000,
-    "interestCoverage": 42.34460547504026,
+    "ebitda": 29513000000,
+    "ebit": 28110000000,
+    "debtTotal": 22071000000,
+    "netDebt": 9133000000,
+    "bookEquity": 36111000000,
+    "debtToEbitda": 0.747839934943923,
+    "netDebtToEbitda": 0.3094568495239386,
+    "ffo": 24907000000,
+    "ffoToDebt": 1.1284944044220924,
+    "interestExpense": 758000000,
+    "interestCoverage": 37.0844327176781,
     "fixedChargeCoverage": {
-     "value": 3.5304502753482345,
+     "value": 6.701152737752161,
      "inputs": {
-      "ebitda": 27588000000,
-      "capex": 1571000000,
-      "cashTaxes": 4220000000,
-      "cashInterest": 587000000,
-      "mandatoryAmortization": 5587000000
+      "ebitda": 29513000000,
+      "capex": 1671000000,
+      "cashTaxes": 4589000000,
+      "cashInterest": 720000000,
+      "mandatoryAmortization": 2750000000
      }
     },
-    "fcf": 21185000000,
-    "fcfToDebt": 0.8835919252585919,
+    "fcf": 22057000000,
+    "fcfToDebt": 0.9993656834760546,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.8690735102218355,
+     "value": 0.747839934943923,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -15222,7 +15207,7 @@
      }
     },
     "netDebtToEbitda": {
-     "value": 0.4194577352472089,
+     "value": 0.3094568495239386,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -15231,7 +15216,7 @@
      }
     },
     "ffoToDebt": {
-     "value": 0.9813146479813146,
+     "value": 1.1284944044220924,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -15264,38 +15249,38 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 0.6309264897781645,
-    "ebitdaDeclinePctToNext": 0.42061765985210964,
+    "turnsToNext": 0.752160065056077,
+    "ebitdaDeclinePctToNext": 0.501440043370718,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
    },
    "maturityLadder": {
     "remainderOfFiscalYear": null,
-    "nextTwelveMonths": 5587000000,
-    "yearTwo": 2750000000,
-    "yearThree": 1470000000,
-    "yearFour": 1176000000,
-    "yearFive": 1500000000,
-    "afterYearFive": 12909000000,
+    "nextTwelveMonths": 2750000000,
+    "yearTwo": 1416000000,
+    "yearThree": 2033000000,
+    "yearFour": 1500000000,
+    "yearFive": 1750000000,
+    "afterYearFive": 13137000000,
     "tagged": true,
-    "asOf": "2025-09-30"
+    "asOf": "2026-09-30"
    },
    "liquidity": {
-    "cash": 12404000000,
+    "cash": 12938000000,
     "revolverCapacity": null,
-    "ltmFcf": 21185000000,
-    "nextTwelveMonthMaturities": 5587000000,
-    "leasePaymentsDue": 163000000,
-    "runwayCoverage": 5.841565217391304
+    "ltmFcf": 22057000000,
+    "nextTwelveMonthMaturities": 2750000000,
+    "leasePaymentsDue": 150000000,
+    "runwayCoverage": 12.067241379310344
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 22417000000,
+    "carryingValue": 19355000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.02750647797488539,
+    "value": 0.03300746804850965,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -15303,10 +15288,8 @@
     "EBITDA is operating income plus D&A, stated as such — never an adjusted figure",
     "FFO is proxied as net income plus depreciation and amortization, not S&P's own fuller bridge, which the tagged data cannot rebuild",
     "cost of debt: DebtWeightedAverageInterestRate not tagged; computed as interest expense over average quarter-over-quarter debt",
-    "maturity ladder is from the latest 10-K (2025-09-30); not retagged in the 2026-03-31 quarter",
     "fixed-charge coverage's cash taxes are proxied by the accrual income-tax provision (IncomeTaxExpenseBenefit); no cash-taxes-paid tag exists in the concept ladder",
-    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator",
-    "next-twelve-month operating lease payments due is from the latest 10-K (2025-09-30); not retagged in the 2026-03-31 quarter"
+    "revolver capacity not tagged (rare among operating companies); treated as 0 in the liquidity-runway numerator"
    ]
   },
   "VZ": {
@@ -15790,35 +15773,35 @@
    "name": "TERAWULF INC.",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-06-30",
+   "periodEnd": "2026-09-30",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-05",
-   "accession": "0001083301-26-000166",
+   "filed": "2026-11-06",
+   "accession": "0001628280-26-071671",
    "leverage": {
-    "ebitda": -309632000,
-    "ebit": -413587000,
+    "ebitda": -370051000,
+    "ebit": -477140000,
     "debtTotal": null,
     "netDebt": null,
-    "bookEquity": 147528000,
+    "bookEquity": 870548000,
     "debtToEbitda": null,
     "netDebtToEbitda": null,
-    "ffo": -1845224000,
+    "ffo": -677128000,
     "ffoToDebt": null,
-    "interestExpense": 195647000,
-    "interestCoverage": -2.1139450132125717,
+    "interestExpense": 239371000,
+    "interestCoverage": -1.9933074599679994,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": -309632000,
-      "capex": 2225074000,
-      "cashTaxes": 132000,
-      "cashInterest": 137957000,
+      "ebitda": -370051000,
+      "capex": 2845778000,
+      "cashTaxes": 160000,
+      "cashInterest": 142958000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": -2504231000,
+    "fcf": -3112897000,
     "fcfToDebt": null,
     "leverageNotComputableReason": "EBITDA is zero or negative this period, so leverage through EBITDA is not meaningful and is not computed"
    },
@@ -15846,11 +15829,11 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 2619191000,
+    "cash": 1602127000,
     "revolverCapacity": null,
-    "ltmFcf": -2504231000,
+    "ltmFcf": -3112897000,
     "nextTwelveMonthMaturities": null,
-    "leasePaymentsDue": 3543000,
+    "leasePaymentsDue": 3789000,
     "runwayCoverage": null
    },
    "debtFairValue": {

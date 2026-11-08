@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-01T13:59:04.440Z",
+  "startedAt": "2026-11-08T14:01:23.508Z",
   "definitionsVersion": 2,
   "companiesAttempted": 137,
   "companiesWritten": 137,
@@ -15,7 +15,7 @@
       "ticker": "BLK",
       "severity": "warn",
       "code": "balance_sheet_tie",
-      "message": "assets do not equal liabilities plus total equity — off by 3.81% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
+      "message": "assets do not equal liabilities plus total equity — off by 2.16% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
     },
     {
       "ticker": "DLR",
@@ -33,7 +33,7 @@
       "ticker": "SPG",
       "severity": "warn",
       "code": "balance_sheet_tie",
-      "message": "assets do not equal liabilities plus total equity — off by 0.68% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
+      "message": "assets do not equal liabilities plus total equity — off by 0.69% of total assets (a balance sheet section outside the pulled concepts, typically redeemable noncontrolling interest)"
     },
     {
       "ticker": "SPGI",
@@ -44,6 +44,6 @@
   ],
   "errorCount": 0,
   "warnCount": 6,
-  "finishedAt": "2026-11-01T13:59:39.542Z",
-  "durationSeconds": 35
+  "finishedAt": "2026-11-08T14:01:51.487Z",
+  "durationSeconds": 28
 }
