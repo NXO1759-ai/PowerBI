@@ -1196,8 +1196,8 @@
      "label": "Q3 FY2025",
      "derived": false,
      "form": "10-Q",
-     "filed": "2025-11-13",
-     "accession": "0001769628-25-000062",
+     "filed": "2026-11-12",
+     "accession": "0001769628-26-000465",
      "tags": {
       "incomeStatement.revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
       "incomeStatement.cogs": "CostOfGoodsAndServicesSold",
@@ -1252,13 +1252,13 @@
       "cashFlow.capex": "PaymentsToAcquirePropertyPlantAndEquipment",
       "cashFlow.debtIssued": "ProceedsFromIssuanceOfLongTermDebt",
       "cashFlow.debtRepaid": "RepaymentsOfLongTermDebt",
+      "cashFlow.financeLeasePrincipal": "FinanceLeasePrincipalPayments",
+      "cashFlow.equityIssued": "ProceedsFromIssuanceOfPrivatePlacement",
+      "cashFlow.ipoProceeds": "ProceedsFromIssuanceInitialPublicOffering",
       "cashFlow.interestPaid": "InterestPaidNet",
       "cashFlow.capexAccrued": "CapitalExpendituresIncurredButNotYetPaid"
      },
-     "notDerivable": [
-      "cashFlow.equityIssued",
-      "cashFlow.ipoProceeds"
-     ],
+     "notDerivable": [],
      "inferredZero": [],
      "derivedFields": [
       "cashFlow.cfOps",
@@ -1269,71 +1269,87 @@
       "cashFlow.capex",
       "cashFlow.debtIssued",
       "cashFlow.debtRepaid",
+      "cashFlow.financeLeasePrincipal",
+      "cashFlow.equityIssued",
+      "cashFlow.ipoProceeds",
       "cashFlow.interestPaid",
       "cashFlow.capexAccrued"
      ],
-     "restated": null,
+     "restated": {
+      "incomeStatement.sellingMarketing": {
+       "original": {
+        "value": 44645000,
+        "filed": "2025-11-13",
+        "form": "10-Q"
+       },
+       "latest": {
+        "value": 45000000,
+        "filed": "2026-11-12",
+        "form": "10-Q"
+       }
+      }
+     },
      "capex": {
-      "tagged": 2389239000,
+      "tagged": 2389000000,
       "capexOther": null,
       "adjustment": null,
-      "total": 2389239000
+      "total": 2389000000
      },
      "ratios": {
-      "capexToOperatingCashFlow": 1.4145452091144672,
-      "capexToRevenue": 1.75077381004722,
-      "capexToDepreciation": 3.7896938252727783
+      "capexToOperatingCashFlow": 1.4144464179988159,
+      "capexToRevenue": 1.7501831501831502,
+      "capexToDepreciation": 3.792063492063492
      },
      "freeCashFlow": {
-      "afterCapex": -700188000,
+      "afterCapex": -700000000,
       "afterCapexBuybacksDividends": null
      },
      "fundingGap": null,
      "cashFlow": {
-      "cfOps": 1689051000,
+      "cfOps": 1689000000,
       "buybacks": null,
       "dividendsPaid": null,
-      "depreciationAmortization": 630457000,
-      "revenue": 1364676000
+      "depreciationAmortization": 630000000,
+      "revenue": 1365000000
      },
      "sourcesAndUses": {
-      "debtIssued": 3166686000,
-      "debtRepaid": 1403850000,
+      "debtIssued": 3121000000,
+      "debtRepaid": 1404000000,
       "otherDebtRepaid": null,
       "shortTermDebtProceeds": null,
       "shortTermDebtRepaid": null,
       "convertsIssued": null,
       "convertsRepaid": null,
-      "equityIssued": null,
-      "ipoProceeds": null,
+      "equityIssued": 0,
+      "ipoProceeds": 0,
       "preferredIssued": null,
       "warrantsIssued": null,
       "jvPartnerFunding": null,
       "jvInvestment": null,
       "financeLeaseAdditions": null,
-      "capexAccrued": 4788343000
+      "capexAccrued": 4837000000
      },
      "cash": {
-      "cash": 1894399000,
-      "restrictedCash": 596777000,
+      "cash": 1894000000,
+      "restrictedCash": 597000000,
       "liquidity": 47449000,
       "liquidityIncludesCash": false,
-      "drawdown": -741399000
+      "drawdown": -741000000
      },
      "debt": {
       "grossDebt": 14205268000,
       "longTermDebt": 10322757000,
       "shortTermDebt": 3712177000,
       "convertibles": null,
-      "netDebt": 12263420000,
-      "netDebtToEbitda": 5.69166199842293,
-      "ebitdaLtm": 2154629000
+      "netDebt": 12263819000,
+      "netDebtToEbitda": 5.692658293421318,
+      "ebitdaLtm": 2154322000
      },
      "interest": {
-      "interestExpense": 283416000,
-      "interestPaid": 195124000,
-      "interestCapitalized": 61764000,
-      "interestCoverage": 0.14402259120035119
+      "interestExpense": 283000000,
+      "interestPaid": 195000000,
+      "interestCapitalized": 62000000,
+      "interestCoverage": 0.1441848624157855
      },
      "leases": {
       "financeLeaseLiability": 12000,
@@ -1383,7 +1399,7 @@
       "maturityAfterYearFive": null
      },
      "capexRunRate": {
-      "value": 9746988000,
+      "value": 9746749000,
       "quarters": 4,
       "checkValue": null
      }
@@ -1465,49 +1481,48 @@
       "cashFlow.debtIssued": "ProceedsFromIssuanceOfLongTermDebt",
       "cashFlow.debtRepaid": "RepaymentsOfLongTermDebt",
       "cashFlow.financeLeasePrincipal": "FinanceLeasePrincipalPayments",
+      "cashFlow.ipoProceeds": "ProceedsFromIssuanceInitialPublicOffering",
       "cashFlow.interestPaid": "InterestPaidNet",
       "cashFlow.interestCapitalized": "InterestCostsCapitalized",
       "cashFlow.capexAccrued": "CapitalExpendituresIncurredButNotYetPaid"
      },
      "notDerivable": [],
-     "inferredZero": [
-      "cashFlow.financeLeasePrincipal"
-     ],
+     "inferredZero": [],
      "derivedFields": [],
      "restated": null,
      "capex": {
-      "tagged": 4059761000,
+      "tagged": 4060000000,
       "capexOther": null,
       "adjustment": null,
-      "total": 4059761000
+      "total": 4060000000
      },
      "ratios": {
-      "capexToOperatingCashFlow": 2.6041653703873573,
-      "capexToRevenue": 2.5820129947771577,
-      "capexToDepreciation": 4.947651737934514
+      "capexToOperatingCashFlow": 2.6042334830019245,
+      "capexToRevenue": 2.5826972010178118,
+      "capexToDepreciation": 4.945188794153472
      },
      "freeCashFlow": {
-      "afterCapex": -2500812000,
+      "afterCapex": -2501000000,
       "afterCapexBuybacksDividends": null
      },
      "fundingGap": null,
      "cashFlow": {
-      "cfOps": 1558949000,
+      "cfOps": 1559000000,
       "buybacks": null,
       "dividendsPaid": null,
-      "depreciationAmortization": 820543000,
-      "revenue": 1572324000
+      "depreciationAmortization": 821000000,
+      "revenue": 1572000000
      },
      "sourcesAndUses": {
-      "debtIssued": 4266314000,
-      "debtRepaid": 420150000,
+      "debtIssued": 4312000000,
+      "debtRepaid": 420000000,
       "otherDebtRepaid": null,
       "shortTermDebtProceeds": null,
       "shortTermDebtRepaid": null,
       "convertsIssued": null,
       "convertsRepaid": null,
       "equityIssued": null,
-      "ipoProceeds": null,
+      "ipoProceeds": 0,
       "preferredIssued": null,
       "warrantsIssued": null,
       "jvPartnerFunding": null,
@@ -1520,7 +1535,7 @@
       "restrictedCash": 819000000,
       "liquidity": 34000000,
       "liquidityIncludesCash": false,
-      "drawdown": -1232601000
+      "drawdown": -1233000000
      },
      "debt": {
       "grossDebt": 21615000000,
@@ -1532,9 +1547,9 @@
       "ebitdaLtm": 2408000000
      },
      "interest": {
-      "interestExpense": 351584000,
-      "interestPaid": 311876000,
-      "interestCapitalized": 84236000,
+      "interestExpense": 352000000,
+      "interestPaid": 312000000,
+      "interestCapitalized": 84000000,
       "interestCoverage": "n/m"
      },
      "leases": {
@@ -1999,6 +2014,219 @@
      },
      "capexRunRate": {
       "value": 20566000000,
+      "quarters": 4,
+      "checkValue": null
+     }
+    },
+    {
+     "periodEnd": "2026-09-30",
+     "periodStart": "2026-07-01",
+     "grain": "quarter",
+     "calendarQuarter": "2026-Q3",
+     "fiscalYear": 2026,
+     "fiscalPeriod": "Q3",
+     "filerFiscalYear": 2026,
+     "label": "Q3 FY2026",
+     "derived": false,
+     "form": "10-Q",
+     "filed": "2026-11-12",
+     "accession": "0001769628-26-000465",
+     "tags": {
+      "incomeStatement.revenue": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "incomeStatement.cogs": "CostOfGoodsAndServicesSold",
+      "incomeStatement.researchDevelopment": "ResearchAndDevelopmentExpense",
+      "incomeStatement.sellingGeneralAdmin": "GeneralAndAdministrativeExpense",
+      "incomeStatement.sellingMarketing": "SellingAndMarketingExpense",
+      "incomeStatement.operatingExpenses": "CostsAndExpenses",
+      "incomeStatement.operatingIncome": "OperatingIncomeLoss",
+      "incomeStatement.interestExpense": "InterestExpenseDebt",
+      "incomeStatement.pretaxIncome": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "incomeStatement.incomeTax": "IncomeTaxExpenseBenefit",
+      "incomeStatement.netIncome": "NetIncomeLoss",
+      "incomeStatement.netIncomeIncludingNci": "NetIncomeLoss",
+      "cashFlow.interestCapitalized": "InterestCostsCapitalized",
+      "balanceSheet.cash": "CashAndCashEquivalentsAtCarryingValue",
+      "balanceSheet.shortTermInvestments": "MarketableSecuritiesCurrent",
+      "balanceSheet.receivables": "AccountsReceivableNetCurrent",
+      "balanceSheet.currentAssets": "AssetsCurrent",
+      "balanceSheet.ppe": "PropertyPlantAndEquipmentNet",
+      "balanceSheet.goodwill": "Goodwill",
+      "balanceSheet.intangibles": "IntangibleAssetsNetExcludingGoodwill",
+      "balanceSheet.operatingLeaseAsset": "OperatingLeaseRightOfUseAsset",
+      "balanceSheet.totalAssets": "Assets",
+      "balanceSheet.payables": "AccountsPayableCurrent",
+      "balanceSheet.deferredRevenue": "ContractWithCustomerLiabilityCurrent",
+      "balanceSheet.currentLiabilities": "LiabilitiesCurrent",
+      "balanceSheet.operatingLeaseLiability": "OperatingLeaseLiability",
+      "balanceSheet.totalLiabilities": "Liabilities",
+      "balanceSheet.equity": "StockholdersEquity",
+      "balanceSheet.retainedEarnings": "RetainedEarningsAccumulatedDeficit",
+      "balanceSheet.remainingPerformanceObligation": "RevenueRemainingPerformanceObligation",
+      "balanceSheet.totalDebtPrincipal": "DebtInstrumentCarryingAmount",
+      "balanceSheet.financeLeaseLiability": "FinanceLeaseLiability",
+      "balanceSheet.financeLeaseAsset": "FinanceLeaseRightOfUseAsset",
+      "balanceSheet.financeLeaseDue": "FinanceLeaseLiabilityPaymentsDue",
+      "balanceSheet.financeLeaseDueNextTwelveMonths": "FinanceLeaseLiabilityPaymentsDueNextTwelveMonths",
+      "balanceSheet.financeLeaseDueYearTwo": "FinanceLeaseLiabilityPaymentsDueYearTwo",
+      "balanceSheet.financeLeaseDueYearThree": "FinanceLeaseLiabilityPaymentsDueYearThree",
+      "balanceSheet.financeLeaseDueYearFour": "FinanceLeaseLiabilityPaymentsDueYearFour",
+      "balanceSheet.opLeaseDue": "LesseeOperatingLeaseLiabilityPaymentsDue",
+      "balanceSheet.opLeaseDueNextTwelveMonths": "LesseeOperatingLeaseLiabilityPaymentsDueNextTwelveMonths",
+      "balanceSheet.maturityRemainderOfFiscalYear": "LongTermDebtMaturitiesRepaymentsOfPrincipalRemainderOfFiscalYear",
+      "balanceSheet.maturityNextTwelveMonths": "LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+      "balanceSheet.maturityYearTwo": "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
+      "balanceSheet.maturityYearThree": "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
+      "balanceSheet.maturityYearFour": "LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
+      "balanceSheet.purchaseObligations": "ContractualObligation",
+      "balanceSheet.lessorBacklog": "LessorOperatingLeasePaymentsToBeReceived",
+      "balanceSheet.restrictedCash": "RestrictedCashAndCashEquivalentsAtCarryingValue",
+      "balanceSheet.liquidity": "MarketableSecuritiesCurrent",
+      "balanceSheet.preferredStock": "PreferredStockValue",
+      "balanceSheet.vieMaxExposure": "VariableInterestEntityEntityMaximumLossExposureAmount",
+      "balanceSheet.interestPayable": "InterestPayableCurrent",
+      "cashFlow.cfOps": "NetCashProvidedByUsedInOperatingActivities",
+      "cashFlow.cfInv": "NetCashProvidedByUsedInInvestingActivities",
+      "cashFlow.cfFin": "NetCashProvidedByUsedInFinancingActivities",
+      "cashFlow.depreciationAmortization": "DepreciationDepletionAndAmortization",
+      "cashFlow.shareBasedComp": "ShareBasedCompensation",
+      "cashFlow.capex": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cashFlow.debtIssued": "ProceedsFromIssuanceOfLongTermDebt",
+      "cashFlow.debtRepaid": "RepaymentsOfLongTermDebt",
+      "cashFlow.financeLeasePrincipal": "FinanceLeasePrincipalPayments",
+      "cashFlow.equityIssued": "ProceedsFromIssuanceOfPrivatePlacement",
+      "cashFlow.ipoProceeds": "ProceedsFromIssuanceInitialPublicOffering",
+      "cashFlow.interestPaid": "InterestPaidNet",
+      "cashFlow.capexAccrued": "CapitalExpendituresIncurredButNotYetPaid"
+     },
+     "notDerivable": [],
+     "inferredZero": [],
+     "derivedFields": [
+      "cashFlow.cfOps",
+      "cashFlow.cfInv",
+      "cashFlow.cfFin",
+      "cashFlow.depreciationAmortization",
+      "cashFlow.shareBasedComp",
+      "cashFlow.capex",
+      "cashFlow.debtIssued",
+      "cashFlow.debtRepaid",
+      "cashFlow.financeLeasePrincipal",
+      "cashFlow.equityIssued",
+      "cashFlow.ipoProceeds",
+      "cashFlow.interestPaid",
+      "cashFlow.capexAccrued"
+     ],
+     "restated": null,
+     "capex": {
+      "tagged": 9441000000,
+      "capexOther": null,
+      "adjustment": null,
+      "total": 9441000000
+     },
+     "ratios": {
+      "capexToOperatingCashFlow": 4.780253164556962,
+      "capexToRevenue": 2.578803605572248,
+      "capexToDepreciation": 4.9978824775013235
+     },
+     "freeCashFlow": {
+      "afterCapex": -7466000000,
+      "afterCapexBuybacksDividends": null
+     },
+     "fundingGap": null,
+     "cashFlow": {
+      "cfOps": 1975000000,
+      "buybacks": null,
+      "dividendsPaid": null,
+      "depreciationAmortization": 1889000000,
+      "revenue": 3661000000
+     },
+     "sourcesAndUses": {
+      "debtIssued": 10301000000,
+      "debtRepaid": 2344000000,
+      "otherDebtRepaid": null,
+      "shortTermDebtProceeds": null,
+      "shortTermDebtRepaid": null,
+      "convertsIssued": null,
+      "convertsRepaid": null,
+      "equityIssued": 0,
+      "ipoProceeds": 0,
+      "preferredIssued": null,
+      "warrantsIssued": null,
+      "jvPartnerFunding": null,
+      "jvInvestment": null,
+      "financeLeaseAdditions": null,
+      "capexAccrued": 11833000000
+     },
+     "cash": {
+      "cash": 4122000000,
+      "restrictedCash": 1405000000,
+      "liquidity": 62000000,
+      "liquidityIncludesCash": false,
+      "drawdown": 1402000000
+     },
+     "debt": {
+      "grossDebt": 47505000000,
+      "longTermDebt": null,
+      "shortTermDebt": null,
+      "convertibles": null,
+      "netDebt": 43321000000,
+      "netDebtToEbitda": "n/m",
+      "ebitdaLtm": 5174000000
+     },
+     "interest": {
+      "interestExpense": 769000000,
+      "interestPaid": 533000000,
+      "interestCapitalized": 54000000,
+      "interestCoverage": "n/m"
+     },
+     "leases": {
+      "financeLeaseLiability": 649000000,
+      "financeLeaseAsset": 859000000,
+      "financeLeaseDue": 822000000,
+      "financeLeaseDueNextTwelveMonths": 361000000,
+      "financeLeaseDueYearTwo": 69000000,
+      "financeLeaseDueYearThree": 71000000,
+      "financeLeaseDueYearFour": 73000000,
+      "financeLeaseDueYearFive": null,
+      "financeLeaseDueAfterYearFive": null,
+      "operatingLeaseLiability": 18697000000,
+      "opLeaseDue": 32954000000,
+      "uncommencedLeases": {
+       "value": null,
+       "label": "Unrecorded unconditional purchase obligation"
+      }
+     },
+     "obligations": {
+      "purchaseObligations": 2100000000,
+      "contractualObligationRemainderOfFiscalYear": null,
+      "contractualObligationNextTwelveMonths": null,
+      "contractualObligationYearTwo": null,
+      "contractualObligationYearThree": null,
+      "contractualObligationYearFour": null,
+      "contractualObligationYearFive": null,
+      "contractualObligationAfterYearFive": null,
+      "lessorBacklog": 300000000,
+      "lessorBacklogNextTwelveMonths": null,
+      "lessorBacklogYearTwo": null,
+      "lessorBacklogYearThree": null,
+      "lessorBacklogYearFour": null,
+      "lessorBacklogYearFive": null,
+      "lessorBacklogThereafter": null,
+      "remainingPerformanceObligation": 132300000000
+     },
+     "obligationsRatios": {
+      "backlogToDebt": 2.784970003157562
+     },
+     "maturities": {
+      "maturityRemainderOfFiscalYear": 2433000000,
+      "maturityNextTwelveMonths": 10974000000,
+      "maturityYearTwo": 5479000000,
+      "maturityYearThree": 4727000000,
+      "maturityYearFour": 4247000000,
+      "maturityYearFive": null,
+      "maturityAfterYearFive": null
+     },
+     "capexRunRate": {
+      "value": 27618000000,
       "quarters": 4,
       "checkValue": null
      }

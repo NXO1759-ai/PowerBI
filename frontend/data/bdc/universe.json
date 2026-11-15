@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-08T14:04:42.505Z",
- "quarter": "CY2026Q2",
+ "generated": "2026-11-15T14:32:47.132Z",
+ "quarter": "CY2026Q3",
  "rule": "814-",
  "notes": {
   "listedSince": "first bar of Yahoo's monthly chart: the month is the listing month, the day can precede the first trade by a day or more"
@@ -20,7 +20,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2021-03-15",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -42,7 +42,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2004-11-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -63,7 +63,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2007-03-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -85,7 +85,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2007-01-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -107,7 +107,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2018-11-12",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -129,7 +129,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2021-10-25",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -151,7 +151,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2020-02-03",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -173,7 +173,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2017-07-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -195,7 +195,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2021-10-04",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -217,7 +217,7 @@
    "fyEndMonth": 3,
    "sic": null,
    "listedSince": "1984-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": true,
    "foundIn": [
@@ -239,7 +239,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "1992-10-01",
-   "priceHistoryEnds": "2026-11-04",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -260,7 +260,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2011-07-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -304,7 +304,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2014-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -326,7 +326,7 @@
    "fyEndMonth": 3,
    "sic": null,
    "listedSince": "2005-07-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": true,
    "foundIn": [
@@ -348,11 +348,10 @@
    "fyEndMonth": 9,
    "sic": null,
    "listedSince": "2010-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": true,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -370,30 +369,9 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2016-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
-   "foundIn": [
-    "frames"
-   ]
-  },
-  {
-   "cik": 1143513,
-   "ticker": "GLAD",
-   "name": "GLADSTONE CAPITAL CORP",
-   "exchange": "Nasdaq",
-   "listed": true,
-   "otc": false,
-   "fileNumbers": [
-    "814-00237"
-   ],
-   "fiscalYearEnd": "0930",
-   "fyEndMonth": 9,
-   "sic": null,
-   "listedSince": "2002-09-01",
-   "priceHistoryEnds": "2026-11-06",
-   "acSource": "prose",
-   "sbaExempt": true,
    "foundIn": [
     "frames"
    ]
@@ -412,7 +390,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2015-04-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -434,7 +412,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2010-11-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -456,7 +434,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2005-07-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -478,7 +456,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2014-03-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -500,7 +478,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2024-05-20",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -522,7 +500,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2022-01-31",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
@@ -544,7 +522,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2007-11-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -566,7 +544,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2004-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -588,7 +566,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2024-01-22",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -610,7 +588,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2025-01-29",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -632,7 +610,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2024-01-22",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -655,7 +633,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2011-06-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": true,
    "foundIn": [
@@ -677,7 +655,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2011-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
@@ -699,7 +677,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2019-07-15",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -721,11 +699,10 @@
    "fyEndMonth": 9,
    "sic": null,
    "listedSince": "2008-07-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -743,7 +720,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2012-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -765,7 +742,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2025-06-12",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -787,11 +764,10 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2003-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -809,11 +785,10 @@
    "fyEndMonth": 9,
    "sic": null,
    "listedSince": "2011-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -831,7 +806,7 @@
    "fyEndMonth": 9,
    "sic": null,
    "listedSince": "2011-02-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-11",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -852,7 +827,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "1994-08-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
@@ -875,11 +850,10 @@
    "fyEndMonth": 9,
    "sic": null,
    "listedSince": "2007-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -897,7 +871,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2024-01-15",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -919,7 +893,7 @@
    "fyEndMonth": 6,
    "sic": null,
    "listedSince": "2004-08-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": null,
    "foundIn": [
@@ -941,7 +915,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "1984-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
@@ -963,7 +937,7 @@
    "fyEndMonth": 3,
    "sic": null,
    "listedSince": "2026-08-13",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
@@ -984,7 +958,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2021-10-18",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -1007,7 +981,7 @@
    "fyEndMonth": 2,
    "sic": null,
    "listedSince": "2007-04-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "tag",
    "sbaExempt": true,
    "foundIn": [
@@ -1029,7 +1003,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2012-12-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -1051,7 +1025,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2010-03-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -1073,11 +1047,10 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2011-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": null,
    "sbaExempt": null,
    "foundIn": [
-    "frames",
     "roster"
    ]
   },
@@ -1095,7 +1068,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2012-05-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": true,
    "foundIn": [
@@ -1117,7 +1090,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2014-04-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -1140,7 +1113,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2021-01-25",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -1161,7 +1134,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2014-04-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
@@ -1182,7 +1155,7 @@
    "fyEndMonth": 12,
    "sic": null,
    "listedSince": "2013-01-01",
-   "priceHistoryEnds": "2026-11-06",
+   "priceHistoryEnds": "2026-11-13",
    "acSource": "prose",
    "sbaExempt": null,
    "foundIn": [
