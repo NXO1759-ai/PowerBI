@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-22T15:00:19.715Z",
+  "startedAt": "2026-11-29T15:58:23.172Z",
   "definitionsVersion": 2,
   "companiesAttempted": 137,
   "companiesWritten": 137,
@@ -44,6 +44,6 @@
   ],
   "errorCount": 0,
   "warnCount": 6,
-  "finishedAt": "2026-11-22T15:00:50.903Z",
-  "durationSeconds": 31
+  "finishedAt": "2026-11-29T15:58:49.709Z",
+  "durationSeconds": 27
 }
