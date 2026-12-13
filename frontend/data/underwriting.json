@@ -1214,41 +1214,41 @@
    "name": "APPLIED MATERIALS INC /DE",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-07-26",
+   "periodEnd": "2026-10-25",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
-   "form": "10-Q",
-   "filed": "2026-08-20",
-   "accession": "0001628280-26-058235",
+   "form": "10-K",
+   "filed": "2026-12-11",
+   "accession": "0001628280-26-078645",
    "leverage": {
-    "ebitda": 9668000000,
-    "ebit": 9141000000,
-    "debtTotal": 6444000000,
-    "netDebt": -2789000000,
-    "bookEquity": 25626000000,
-    "debtToEbitda": 0.6665287546545304,
-    "netDebtToEbitda": -0.2884774513860157,
-    "ffo": 9794000000,
-    "ffoToDebt": 1.5198634388578522,
-    "interestExpense": 277000000,
-    "interestCoverage": 33,
+    "ebitda": 11658000000,
+    "ebit": 11087000000,
+    "debtTotal": 6433000000,
+    "netDebt": -2906000000,
+    "bookEquity": 26106000000,
+    "debtToEbitda": 0.5518099159375536,
+    "netDebtToEbitda": -0.2492708869445874,
+    "ffo": 10659000000,
+    "ffoToDebt": 1.6569252292864916,
+    "interestExpense": 274000000,
+    "interestCoverage": 40.46350364963504,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 9668000000,
-      "capex": 2773000000,
-      "cashTaxes": 1460000000,
-      "cashInterest": 260000000,
+      "ebitda": 11658000000,
+      "capex": 2672000000,
+      "cashTaxes": 1449000000,
+      "cashInterest": 246000000,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 5623000000,
-    "fcfToDebt": 0.8725946617008069,
+    "fcf": 6196000000,
+    "fcfToDebt": 0.9631587128866781,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.6665287546545304,
+     "value": 0.5518099159375536,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -1257,11 +1257,11 @@
      }
     },
     "netDebtToEbitda": {
-     "value": -0.2884774513860157,
+     "value": -0.2492708869445874,
      "band": null
     },
     "ffoToDebt": {
-     "value": 1.5198634388578522,
+     "value": 1.6569252292864916,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -1294,8 +1294,8 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 0.8334712453454696,
-    "ebitdaDeclinePctToNext": 0.5556474968969797,
+    "turnsToNext": 0.9481900840624464,
+    "ebitdaDeclinePctToNext": 0.6321267227082976,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -1312,20 +1312,20 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 7037000000,
+    "cash": 7239000000,
     "revolverCapacity": null,
-    "ltmFcf": 5623000000,
+    "ltmFcf": 6196000000,
     "nextTwelveMonthMaturities": null,
     "leasePaymentsDue": null,
     "runwayCoverage": null
    },
    "debtFairValue": {
     "fairValue": null,
-    "carryingValue": 5245000000,
+    "carryingValue": 5233000000,
     "markPct": null
    },
    "costOfDebt": {
-    "value": 0.04294906581905574,
+    "value": 0.042556496078279105,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
@@ -10721,41 +10721,41 @@
    "name": "NVIDIA CORP",
    "basis": "ltm",
    "sectorCaveat": null,
-   "periodEnd": "2026-07-26",
+   "periodEnd": "2026-10-25",
    "fiscalYear": 2026,
    "fiscalPeriod": "LTM",
    "form": "10-Q",
-   "filed": "2026-08-26",
-   "accession": "0001045810-26-000075",
+   "filed": "2026-12-09",
+   "accession": "0001045810-26-000101",
    "leverage": {
-    "ebitda": 201266000000,
-    "ebit": 197579000000,
-    "debtTotal": 33366000000,
-    "netDebt": -23220000000,
-    "bookEquity": 228984000000,
-    "debtToEbitda": 0.1657806087466338,
-    "netDebtToEbitda": -0.11536970973736249,
-    "ffo": 196566000000,
-    "ffoToDebt": 5.891206617514835,
-    "interestExpense": 463000000,
-    "interestCoverage": 426.7365010799136,
+    "ebitda": 243279000000,
+    "ebit": 239089000000,
+    "debtTotal": 32371000000,
+    "netDebt": -21141000000,
+    "bookEquity": 266666000000,
+    "debtToEbitda": 0.1330612177787643,
+    "netDebtToEbitda": -0.08690022566682698,
+    "ffo": 230446000000,
+    "ffoToDebt": 7.118902721571777,
+    "interestExpense": 801000000,
+    "interestCoverage": 298.48813982521847,
     "fixedChargeCoverage": {
      "value": null,
      "inputs": {
-      "ebitda": 201266000000,
-      "capex": 7354000000,
-      "cashTaxes": 36865000000,
+      "ebitda": 243279000000,
+      "capex": 10140000000,
+      "cashTaxes": 44569000000,
       "cashInterest": null,
       "mandatoryAmortization": null
      }
     },
-    "fcf": 127006000000,
-    "fcfToDebt": 3.806449679314272,
+    "fcf": 148723000000,
+    "fcfToDebt": 4.5943282567730375,
     "leverageNotComputableReason": null
    },
    "spBand": {
     "debtToEbitda": {
-     "value": 0.1657806087466338,
+     "value": 0.1330612177787643,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -10764,11 +10764,11 @@
      }
     },
     "netDebtToEbitda": {
-     "value": -0.11536970973736249,
+     "value": -0.08690022566682698,
      "band": null
     },
     "ffoToDebt": {
-     "value": 5.891206617514835,
+     "value": 7.118902721571777,
      "band": {
       "key": "minimal",
       "label": "Minimal",
@@ -10801,8 +10801,8 @@
      "min": 1.5,
      "max": 2
     },
-    "turnsToNext": 1.3342193912533662,
-    "ebitdaDeclinePctToNext": 0.8894795941689108,
+    "turnsToNext": 1.3669387822212358,
+    "ebitdaDeclinePctToNext": 0.9112925214808238,
     "guidanceLine": null,
     "turnsToGuidanceLine": null,
     "ebitdaDeclinePctToGuidanceLine": null
@@ -10819,20 +10819,20 @@
     "asOf": null
    },
    "liquidity": {
-    "cash": 22443000000,
+    "cash": 29089000000,
     "revolverCapacity": null,
-    "ltmFcf": 127006000000,
+    "ltmFcf": 148723000000,
     "nextTwelveMonthMaturities": null,
-    "leasePaymentsDue": 718000000,
+    "leasePaymentsDue": 810000000,
     "runwayCoverage": null
    },
    "debtFairValue": {
-    "fairValue": 31400000000,
-    "carryingValue": 32366000000,
-    "markPct": 0.9701538651671507
+    "fairValue": 29400000000,
+    "carryingValue": 32371000000,
+    "markPct": 0.9082203206573786
    },
    "costOfDebt": {
-    "value": 0.022134047232048953,
+    "value": 0.02436983738229612,
     "source": "fallback: interest expense over average debt",
     "tag": null
    },
